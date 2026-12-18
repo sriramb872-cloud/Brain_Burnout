@@ -1,0 +1,422 @@
+﻿TC1,TC2,TC3,TC4,BRNT1,BRNT2,BRNT3,BRNT4,BRNT5,TCFLT1,TCFLT2,TCFLT3,TCFLT4,LDSHP1,LDSHP2,LDSHP3,LDSHP4,TMPRFM1,TMPRFM2,TMPRFM3,TMPRFM4,DSPS1,DSPS2,DSPS3,DSPS4,DSPS5,AGE,KINQ,KNOVA,Education,Gender,Country of Residence,Location of the Company,Begining of Remote work activity,End of Remote work activity,Marital,Profession
+6,5,3,2,4,4,3,4,4,6,4,3,6,4,3,6,4,6,3,5,3,5,4,3,4,5,37,5,5,Master,Male,Other,Other,2022,Still working,Married,Engineering
+7,7,7,7,1,6,2,3,2,1,1,1,1,1,7,4,7,7,7,7,7,1,3,2,1,1,30,7,7,Bachelor,Female,Portugal,Portugal,2020,Still working,Married,IT
+7,7,7,7,3,3,5,3,3,3,3,2,3,5,5,3,5,5,4,5,4,5,4,4,4,3,35,5,1,Master,Male,Portugal,Portugal,2020,Still working,Non-marital partnership,IT
+6,6,6,6,1,4,3,4,3,4,2,7,4,5,6,4,3,6,7,6,6,1,1,2,1,1,25,6,4,Master,Male,Portugal,Portugal,2021,Still working,Non-marital partnership,"Finance (Banks, Insurance, Brokers)"
+7,7,7,7,5,5,7,1,1,6,1,2,1,7,7,7,7,7,7,7,7,4,4,4,4,4,31,4,4,Master,Male,Portugal,Portugal,Before Pandemic,Still working,Married,IT
+7,7,7,7,7,7,1,1,1,1,1,1,1,7,7,1,7,7,7,7,7,1,1,1,1,1,36,5,1,Professional education,Male,Portugal,Portugal,Before Pandemic,Still working,Married,IT
+6,6,7,6,2,1,6,4,2,2,2,1,2,6,6,6,7,4,4,4,4,1,1,1,1,1,46,6,2,Bachelor,Male,Portugal,Portugal,2023,Still working,Married,IT
+6,6,7,7,6,7,2,3,2,4,4,1,1,1,2,5,3,7,6,7,6,6,7,7,5,4,35,6,6,Bachelor,Female,Portugal,Portugal,2021,Still working,Non-marital partnership,IT
+7,7,7,4,1,2,7,7,1,1,7,1,1,7,7,7,7,7,7,7,4,1,1,1,1,1,31,6,4,Bachelor,Female,Other,Portugal,2020,Still working,Married,Other
+7,7,7,7,1,1,7,1,1,1,1,1,1,7,7,2,7,7,2,2,1,1,1,1,1,1,26,6,1,Master,Male,Portugal,Portugal,2023,Still working,Single,"Finance (Banks, Insurance, Brokers)"
+7,7,7,4,1,1,2,4,1,1,1,1,1,6,6,4,7,5,5,6,6,1,1,1,1,1,29,7,5,Bachelor,Female,Portugal,Portugal,2023,Still working,Married,IT
+6,5,6,7,2,4,4,3,2,3,2,1,1,6,7,4,7,6,4,4,4,2,3,3,1,2,28,5,5,Bachelor,Male,Portugal,Portugal,2020,Still working,Single,IT
+6,6,6,7,4,3,2,5,2,2,5,1,1,5,5,4,4,5,3,4,4,4,4,4,4,4,29,7,1,Bachelor,Male,Portugal,Portugal,2020,Still working,Single,IT
+5,5,5,7,6,4,4,6,2,3,6,5,5,3,4,2,6,5,5,5,4,6,3,5,3,5,37,6,1,High school,Female,Portugal,Portugal,2021,Still working,Single,IT
+7,7,7,7,1,1,3,1,1,2,4,1,1,1,2,1,1,7,7,7,5,1,1,4,4,1,24,1,1,High school,Male,Portugal,Portugal,2021,Still working,Single,IT
+7,7,7,7,1,4,2,1,1,1,2,1,1,6,6,3,6,7,6,6,6,1,1,1,1,1,49,5,2,Master,Female,Portugal,Portugal,Before Pandemic,Still working,Married,IT
+7,7,6,4,2,5,2,1,4,2,3,2,2,5,6,5,6,7,7,6,7,1,1,1,1,1,44,6,6,Professional education,Male,Portugal,Portugal,2020,Still working,Single,IT
+4,4,4,2,3,5,5,5,5,6,3,4,5,5,5,5,4,5,6,6,5,6,6,4,5,4,32,4,5,Bachelor,Male,Portugal,Portugal,2019,2023,Divorced,Design
+4,4,2,5,4,5,4,4,7,7,3,5,4,5,5,4,7,3,3,3,2,4,5,5,6,6,33,5,5,Bachelor,Female,Portugal,Portugal,2021,2022,Married,"Finance (Banks, Insurance, Brokers)"
+7,7,6,6,5,6,2,6,6,5,3,3,5,6,5,4,5,4,5,4,5,5,4,5,5,5,30,5,6,Bachelor,Female,Portugal,Portugal,2020,2023,Married,Engineering
+6,6,5,6,3,5,1,3,2,2,3,2,2,5,5,5,7,4,4,1,4,3,3,3,3,3,29,5,3,Bachelor,Male,Portugal,Portugal,2020,Still working,Single,IT
+5,4,3,2,5,7,2,5,4,5,4,5,5,5,4,6,5,4,4,4,5,6,6,4,4,5,30,7,6,PhD,Male,Portugal,Portugal,Before Pandemic,2020,Single,Engineering
+5,1,7,3,4,4,3,5,6,7,3,5,5,4,6,6,6,6,2,4,4,4,1,3,1,1,35,6,7,PhD,Male,Portugal,Portugal,Before Pandemic,2019,Married,IT
+5,5,2,3,6,5,1,6,7,2,1,4,2,4,5,4,2,5,6,5,7,5,7,5,6,5,34,5,4,Bachelor,Female,Portugal,Portugal,2021,2021,Married,IT
+6,5,3,2,5,5,3,5,5,5,3,6,5,5,5,5,5,5,5,5,6,6,6,6,6,5,31,5,5,Bachelor,Male,Portugal,Portugal,2020,2022,Married,Marketing
+5,6,3,2,5,5,2,6,5,5,2,6,5,5,6,5,4,4,5,5,4,6,5,5,4,4,31,6,5,Bachelor,Male,Portugal,Portugal,2021,2023,Married,Telemarketing
+4,5,2,2,5,5,3,5,6,5,3,5,5,5,5,4,4,4,4,5,5,5,4,5,6,5,29,5,5,Professional education,Male,Portugal,Portugal,2021,2023,Married,
+5,6,3,2,5,5,3,5,5,5,2,5,6,5,6,6,5,5,4,4,5,5,4,2,5,5,32,5,5,Professional education,Male,Portugal,Portugal,2021,2021,Married,Architect
+6,6,2,3,5,6,3,5,6,6,2,5,5,6,5,5,5,6,6,6,6,6,5,5,6,5,31,5,6,Bachelor,Male,Portugal,Portugal,2019,2023,Married,"Finance (Banks, Insurance, Brokers)"
+6,5,2,3,4,3,3,4,3,5,4,3,4,4,3,4,3,5,4,5,4,6,5,4,5,4,36,,5,Professional education,Male,Other,Other,2019,2022,Married,Telemarketing
+6,5,2,4,6,5,1,5,6,6,2,7,6,6,7,7,6,6,5,6,5,6,5,6,5,6,30,5,6,Bachelor,Female,Portugal,Portugal,2020,2019,Married,Design
+6,6,4,2,5,7,2,5,6,6,2,7,7,4,5,6,2,4,4,4,5,4,4,4,4,4,29,5,5,Professional education,Male,Other,Other,2021,2022,Married,Other
+5,6,3,4,5,6,4,5,4,6,3,6,4,4,6,5,4,6,5,6,5,6,5,6,5,6,45,5,4,Professional education,Male,Portugal,Portugal,2021,2020,Married,Public administration
+6,5,1,3,6,7,2,5,6,5,2,4,6,6,7,6,5,6,5,6,5,7,6,5,6,6,35,6,5,Professional education,Female,Portugal,Portugal,2020,2020,Married,Public administration
+6,5,4,3,5,6,3,4,6,6,3,6,4,6,5,4,6,6,5,4,6,6,5,6,4,5,53,5,4,Professional education,Male,Portugal,Portugal,2020,2021,Married,Health Sector
+6,5,4,3,6,5,2,5,4,6,3,4,5,6,5,4,6,5,6,4,5,6,4,5,4,5,25,5,6,Professional education,Female,Portugal,Portugal,2020,2021,Married,Telemarketing
+6,5,2,3,6,7,3,6,5,6,2,7,4,6,5,6,5,5,5,6,5,5,6,5,6,5,36,5,6,Bachelor,Male,Portugal,Portugal,2020,2021,Married,Public administration
+6,5,2,3,6,5,4,6,4,6,3,6,4,5,6,4,6,6,5,6,5,6,5,5,6,5,36,5,6,Professional education,Male,Portugal,Portugal,2021,2021,Married,Engineering
+6,5,2,3,5,6,3,6,5,5,2,5,6,5,6,5,6,5,5,6,4,5,6,4,5,4,26,6,5,Professional education,Male,Portugal,Portugal,2021,2021,Married,Public administration
+4,3,5,5,3,2,7,2,2,3,6,2,2,3,3,2,2,3,2,3,3,3,2,2,2,3,32,3,3,Professional education,Female,Portugal,Portugal,2021,2022,Married,Telecommunications
+4,5,5,4,5,4,3,5,1,4,3,5,4,4,5,5,6,5,5,6,6,1,4,4,2,1,27,6,7,Bachelor,Female,Other,Other,2019,2022,Married,Public administration
+6,5,2,3,6,4,2,4,5,5,2,5,6,4,5,6,5,4,6,5,4,5,6,4,5,5,30,5,6,Professional education,Male,Portugal,Portugal,2021,2021,Married,Public administration
+3,2,4,2,4,4,3,3,3,4,4,2,2,7,5,6,4,5,4,4,5,2,2,4,4,2,39,6,6,Bachelor,Male,Portugal,Portugal,2019,2019,Married,Public administration
+6,6,2,2,6,6,2,6,6,6,2,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,31,7,7,Middle school,Female,Portugal,Portugal,2022,Still working,Married,Education
+5,5,2,3,4,6,4,6,4,4,2,4,5,6,5,6,5,4,6,5,4,5,6,4,5,4,35,5,6,Professional education,Male,Portugal,Portugal,2020,2021,Married,Public administration
+6,5,4,3,6,5,4,5,4,6,3,4,5,6,3,5,4,6,5,4,5,4,5,6,5,4,35,4,5,Professional education,Male,Portugal,Portugal,2021,2022,Married,Health Sector
+4,4,4,4,5,5,3,5,5,4,3,5,6,5,5,6,6,5,5,5,6,5,6,6,5,6,26,6,6,Professional education,Female,Other,Portugal,2020,2021,Married,"Finance (Banks, Insurance, Brokers)"
+5,5,3,4,3,4,2,6,6,4,4,5,4,3,3,4,4,5,5,5,5,3,3,2,3,2,38,5,5,Bachelor,Male,Portugal,Portugal,2020,2022,Married,IT
+7,7,7,5,2,2,3,2,2,1,1,2,2,7,7,4,5,7,6,6,7,3,3,3,2,3,35,7,7,Bachelor,Male,Portugal,Portugal,2022,Still working,Married,Telemarketing
+5,5,5,5,1,3,1,1,1,3,1,1,3,7,7,7,5,1,1,1,3,1,1,1,3,1,36,4,3,Professional education,Female,Other,Other,2021,2022,Married,Public administration
+7,7,5,3,5,5,2,5,4,4,3,3,2,5,6,7,6,7,6,6,6,5,5,6,5,4,28,5,5,Professional education,Female,Portugal,Portugal,2020,Still working,Single,Education
+7,7,7,6,2,2,2,2,2,2,2,2,3,6,7,6,3,7,6,6,6,2,2,7,5,2,32,7,6,Professional education,Female,Portugal,Portugal,2021,2023,Divorced,Marketing
+4,6,2,4,4,7,3,6,5,5,2,6,6,6,4,5,4,5,6,6,5,3,6,5,6,5,30,5,5,Bachelor,Male,Portugal,Portugal,Before Pandemic,2020,Married,Telemarketing
+7,4,5,5,3,3,5,2,3,3,6,3,3,3,2,3,3,4,3,3,2,3,3,3,4,3,32,4,4,Professional education,Male,Other,Portugal,2021,2020,Married,Telemarketing
+5,5,4,4,5,4,3,4,3,5,4,4,4,5,5,5,5,6,5,5,5,4,3,4,2,3,34,7,7,Bachelor,Male,Portugal,Portugal,2020,Still working,Married,IT
+4,1,5,1,7,7,1,7,7,2,1,6,7,5,7,4,1,6,7,5,5,5,6,6,7,2,25,4,6,Bachelor,Male,Other,Other,2022,Still working,Single,
+5,6,3,3,5,3,4,6,5,5,4,5,6,5,4,5,6,6,5,5,4,5,4,4,4,4,33,5,5,Bachelor,Male,Other,Other,2021,2021,Married,Education
+4,3,3,4,7,5,5,4,5,7,4,5,5,6,2,7,5,5,4,3,4,2,3,5,2,1,28,6,6,Bachelor,Male,Portugal,Portugal,2020,2022,Married,IT
+7,7,7,7,2,1,2,3,1,1,1,4,1,5,7,7,6,6,5,6,7,1,2,2,1,1,34,5,7,PhD,Female,Portugal,Portugal,2019,Still working,Married,Engineering
+5,6,5,4,4,4,4,4,4,5,5,3,4,3,4,4,3,5,5,4,5,2,2,2,2,2,32,5,5,Master,Male,Portugal,Portugal,2020,2023,Married,Education
+5,4,4,2,6,6,4,5,4,5,2,4,5,5,4,6,6,5,5,4,4,5,5,6,6,4,32,5,5,Professional education,Male,Other,Other,Before Pandemic,Still working,Divorced,Engineering
+6,5,4,2,4,2,4,4,3,2,4,5,6,6,7,7,7,6,4,4,6,4,5,5,2,1,30,4,4,Professional education,Female,Portugal,Portugal,2020,2023,Married,Marketing
+6,7,4,4,5,3,4,3,3,3,2,4,3,5,4,4,5,5,5,4,5,4,3,5,5,3,38,5,5,Master,Female,Portugal,Portugal,2021,Still working,Non-marital partnership,Education
+5,4,4,3,6,5,5,5,6,5,4,6,5,5,4,5,5,3,4,5,5,6,4,5,6,6,29,5,4,PhD,Male,Other,Portugal,2022,2023,Single,Public administration
+6,5,4,5,5,6,4,3,5,5,2,5,4,5,3,5,5,5,4,5,5,5,3,5,5,6,28,5,5,Bachelor,Female,Other,Other,2023,2023,Single,"Finance (Banks, Insurance, Brokers)"
+6,5,4,3,6,5,4,3,5,5,4,3,6,5,4,3,5,5,4,4,6,5,6,5,5,4,30,5,4,PhD,Female,Other,Portugal,2022,2023,Single,Design
+7,6,7,5,5,3,3,5,5,2,3,2,2,6,6,7,6,5,6,5,5,4,4,3,3,5,31,6,5,Bachelor,Male,Portugal,Portugal,2020,Still working,Single,Other
+4,3,4,3,3,5,5,4,3,3,4,3,4,3,4,5,5,7,7,3,4,7,7,7,5,1,32,5,6,High school,Prefer no to say,Portugal,Other,2023,Still working,Married,
+7,7,5,5,2,7,1,7,3,5,3,2,1,3,6,6,5,7,7,7,7,5,5,6,1,6,25,7,7,Professional education,Male,Portugal,Portugal,2020,Still working,Single,IT
+7,7,7,7,5,2,2,5,2,7,1,3,4,7,7,6,6,7,7,6,6,2,3,2,3,3,31,6,6,Bachelor,Male,Portugal,Portugal,2020,Still working,Single,Other
+5,6,7,6,4,5,2,4,5,4,3,6,6,4,5,6,4,4,5,6,6,3,4,6,3,4,36,5,4,PhD,Female,Portugal,Portugal,2020,2023,Married,"Finance (Banks, Insurance, Brokers)"
+5,6,3,3,4,5,2,5,5,6,4,5,5,5,4,5,5,6,5,5,5,6,5,5,5,6,21,5,5,Bachelor,Male,Portugal,Portugal,2019,2022,Single,Public administration
+6,5,3,3,5,6,3,4,6,5,2,5,6,5,6,5,5,6,4,5,5,4,4,5,4,4,22,6,6,Bachelor,Male,Portugal,Portugal,2019,2022,Single,Architect
+5,6,2,3,4,5,2,5,5,6,3,4,5,5,5,5,4,5,4,5,6,4,3,4,4,3,23,5,5,Bachelor,Male,Portugal,Portugal,2019,2022,Single,Culture Sector
+6,6,6,2,5,4,3,3,4,5,4,3,3,4,5,6,6,5,4,5,4,2,2,2,2,2,31,4,3,Master,Male,Other,Other,2020,Still working,Married,Public administration
+6,6,2,3,6,5,3,5,6,5,3,5,6,5,6,5,5,5,5,4,6,5,3,3,4,4,24,5,5,Bachelor,Male,Portugal,Portugal,2021,2022,Single,Design
+5,6,2,3,6,6,3,5,6,6,3,5,6,6,5,6,6,6,5,5,6,5,4,3,4,4,23,5,5,Bachelor,Male,Portugal,Portugal,2019,2023,Single,Architect
+5,5,3,4,5,6,3,5,4,5,3,5,5,6,5,4,5,5,4,5,5,5,4,3,4,5,28,5,4,Bachelor,Female,Other,Other,2020,2020,Single,Engineering
+5,4,5,5,4,3,6,3,3,3,4,4,3,4,3,3,3,4,4,4,2,4,4,4,4,4,31,4,4,Professional education,Male,Other,Other,2021,2022,Divorced,Lawyer
+6,6,3,5,5,4,3,3,3,5,4,4,4,5,5,6,6,5,5,4,3,5,4,4,4,6,26,5,4,Master,Male,Other,Portugal,2021,2023,Single,Marketing
+6,6,3,4,6,7,3,4,4,5,4,4,5,5,5,4,4,5,4,4,6,5,6,4,5,6,27,5,6,PhD,Male,Other,Other,2022,2023,Single,Telecommunications
+5,4,4,5,4,4,3,5,7,6,4,5,4,5,5,6,5,5,5,4,5,5,4,5,5,6,28,5,5,Master,Female,Other,Other,2022,2023,Single,Entertainment
+6,6,3,2,6,5,3,4,5,5,2,5,5,5,6,5,5,4,6,6,6,5,6,6,5,6,27,5,5,Bachelor,Female,Portugal,Portugal,2019,2022,Married,Health Sector
+5,6,3,3,5,6,2,5,5,6,3,5,5,6,6,5,5,6,5,5,6,6,5,4,6,5,28,6,6,Bachelor,Male,Portugal,Portugal,2019,2022,,Engineering
+5,6,3,3,5,6,3,5,5,6,3,5,5,6,5,5,5,6,4,5,6,4,3,3,5,4,29,6,6,Bachelor,Female,Portugal,Portugal,2019,2023,Married,Marketing
+5,6,2,3,5,5,2,5,5,5,2,5,5,5,6,5,5,6,6,6,5,4,5,4,4,4,25,5,5,Professional education,Female,Portugal,Portugal,2019,2022,Single,Lawyer
+5,6,3,4,5,6,2,5,5,5,2,5,5,5,6,6,5,6,5,6,5,5,4,3,3,4,26,5,5,Bachelor,Male,Portugal,Portugal,2019,2022,Married,Entertainment
+5,5,6,4,4,5,4,5,5,4,4,4,5,4,4,5,5,5,3,5,5,3,4,5,4,4,26,5,4,Bachelor,Female,Portugal,Portugal,2020,2021,Single,Public administration
+4,3,3,2,5,3,4,3,2,5,3,5,5,5,2,5,3,4,2,2,3,4,5,5,4,4,20,4,5,Bachelor,Female,Other,Other,2022,Still working,Single,Marketing
+5,5,6,4,4,4,4,2,2,4,2,3,2,4,4,5,6,5,4,5,5,2,3,2,2,3,24,5,5,Master,Female,Other,Other,Before Pandemic,2023,Married,Culture Sector
+5,4,3,5,3,5,4,3,5,4,5,5,4,4,5,4,3,3,3,4,4,3,4,3,4,4,31,4,3,Bachelor,Male,Other,Other,2021,,Married,Entertainment
+4,3,2,3,5,4,6,4,4,4,5,5,3,5,2,4,5,4,3,5,5,5,4,5,3,3,34,5,6,Bachelor,Male,Other,Portugal,2020,2021,Married,Culture Sector
+5,4,3,2,5,6,2,5,5,5,2,5,4,6,5,4,4,6,4,4,5,5,5,3,4,4,33,5,6,Master,Male,Other,Other,2022,2023,Married,Public administration
+4,4,3,2,5,5,4,3,3,5,4,5,5,5,5,4,4,4,5,5,6,5,3,4,5,5,32,6,5,PhD,Male,Other,Portugal,2022,2023,Married,Entertainment
+5,5,3,4,6,6,3,4,4,5,4,4,6,6,5,4,5,5,6,4,3,5,6,6,4,4,31,6,6,Master,Female,Other,Portugal,2021,2023,Married,Telemarketing
+5,6,3,4,5,5,2,5,3,5,3,4,5,5,6,6,6,5,3,4,5,5,4,6,4,5,30,5,6,Master,Male,Other,Other,2022,2022,Married,"Finance (Banks, Insurance, Brokers)"
+4,5,6,5,2,6,1,1,1,6,2,1,2,6,6,2,6,5,5,5,6,4,3,2,3,2,38,6,5,Professional education,Female,Other,Other,Before Pandemic,2022,Married,
+5,6,2,3,6,5,3,5,5,5,3,6,5,5,6,5,5,6,5,6,5,4,3,4,4,5,27,5,5,Bachelor,Male,Portugal,Portugal,2019,2022,Married,Education
+5,6,2,3,6,6,3,5,6,5,2,6,5,6,5,5,6,6,5,5,6,6,5,5,5,6,28,5,5,Bachelor,Male,Portugal,Portugal,2019,2022,Married,"Finance (Banks, Insurance, Brokers)"
+5,6,3,3,5,6,2,5,5,5,2,6,5,6,5,5,5,5,6,5,4,4,4,3,3,4,29,5,5,Master,Female,Portugal,Portugal,2020,2022,Married,Telecommunications
+5,6,2,3,5,6,2,5,5,6,3,6,6,6,5,5,6,5,6,6,5,4,3,3,4,3,30,6,6,Master,Male,Portugal,Portugal,2019,2022,Married,Entertainment
+5,6,2,3,5,6,3,5,6,5,2,6,5,5,6,6,6,6,5,6,6,5,5,3,5,6,31,5,6,Master,Male,Portugal,Portugal,2019,2022,Married,Engineering
+5,5,5,3,5,2,2,2,2,4,4,3,5,2,5,7,6,6,6,5,2,4,5,5,4,2,28,5,6,PhD,Female,Portugal,Portugal,2020,2023,Married,Design
+6,6,6,2,2,3,1,2,1,2,2,2,2,7,7,4,5,7,7,7,5,4,3,5,6,2,31,7,5,High school,Female,Portugal,Portugal,2022,Still working,Married,
+5,6,2,2,5,6,2,5,6,6,3,5,6,5,6,5,5,5,6,5,5,4,3,5,4,4,35,6,6,Master,Male,Portugal,Portugal,2019,2023,Married,Health Sector
+5,6,2,3,5,6,2,5,5,5,2,6,5,5,6,6,5,5,5,6,6,4,2,3,4,4,34,5,5,Master,Female,Portugal,Portugal,2019,2023,Single,Lawyer
+5,6,2,3,5,6,2,5,5,5,2,5,5,5,6,5,5,6,5,6,6,4,3,5,4,3,33,5,6,Master,Male,Portugal,Portugal,2019,2023,Married,Culture Sector
+5,6,2,2,6,5,2,6,5,6,3,5,6,6,5,5,6,6,6,5,5,5,4,3,4,4,32,6,6,Bachelor,Male,Portugal,Portugal,2019,2023,Married,Culture Sector
+5,6,2,3,5,6,3,5,4,5,3,6,6,6,5,6,5,5,6,5,5,4,3,4,3,3,31,5,5,Bachelor,Male,Portugal,Portugal,2019,2023,Married,Architect
+5,5,5,4,4,5,2,3,3,3,6,4,3,7,7,5,4,4,6,4,5,2,3,2,3,3,25,4,4,Master,Female,Other,Other,2021,Still working,Married,"Finance (Banks, Insurance, Brokers)"
+6,3,4,4,5,5,4,6,5,5,4,5,4,5,6,5,6,5,6,5,4,6,5,4,5,6,30,5,6,Bachelor,Female,Other,Other,2020,2021,Married,Engineering
+5,5,5,4,6,6,4,3,4,5,2,5,4,5,3,4,5,5,4,6,5,5,6,4,5,5,29,5,4,Bachelor,Male,Other,Portugal,2020,2022,Single,Education
+6,6,5,4,5,5,5,3,5,5,3,3,3,5,5,4,3,5,6,4,3,5,4,5,6,6,28,5,6,Master,Male,Other,Other,2022,2023,Single,Public administration
+6,5,4,4,5,3,4,5,6,5,2,3,4,5,5,3,3,5,5,3,4,4,5,6,4,4,27,5,6,Master,Female,Other,Portugal,2022,2023,Single,Design
+5,3,5,4,6,6,3,3,4,5,4,5,4,6,4,4,5,4,5,3,4,5,4,6,6,5,26,5,6,PhD,Male,Other,Portugal,2022,2022,Single,Design
+6,6,6,4,3,4,4,3,2,2,3,3,3,5,5,3,6,5,5,6,5,3,6,4,5,3,30,5,6,Professional education,Male,Other,Other,2021,Still working,,Other
+6,6,5,3,6,6,2,6,4,3,3,5,4,6,5,5,5,5,4,5,4,3,3,4,3,4,28,5,5,Bachelor,Male,Other,Other,2020,2022,Married,Marketing
+7,3,1,1,3,4,1,2,1,3,1,1,1,7,7,7,7,7,7,7,7,1,1,1,1,1,21,1,7,Bachelor,Male,Other,Other,Before Pandemic,Still working,Married,Other
+7,7,6,6,1,5,1,1,1,5,3,2,2,6,6,6,6,5,6,5,6,5,5,3,3,3,28,7,6,Bachelor,Male,Portugal,Portugal,2020,2023,Married,
+7,7,7,1,7,1,1,1,1,1,1,1,1,7,7,7,6,7,1,1,1,2,1,3,2,1,33,7,7,Bachelor,Male,Other,Other,2019,Still working,Married,Engineering
+7,7,7,6,2,5,2,1,1,1,4,1,1,6,6,3,6,6,6,6,6,1,1,1,1,1,30,6,6,Bachelor,Male,Portugal,Portugal,2020,Still working,Married,Design
+6,6,6,6,2,1,3,5,1,1,5,1,1,7,7,6,5,6,7,6,6,1,1,1,1,1,40,6,7,Bachelor,Male,Portugal,Portugal,2021,2023,Married,Architect
+6,6,1,2,4,5,3,4,5,5,2,5,7,5,6,5,6,6,5,6,7,5,6,6,7,5,25,7,7,Bachelor,Male,Portugal,Portugal,2020,2021,Married,Education
+5,5,3,3,5,5,3,5,5,5,3,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,28,5,5,Professional education,Female,Portugal,Portugal,2020,2020,Single,
+4,5,3,4,5,4,4,5,4,4,3,5,4,4,6,5,5,5,6,5,5,6,6,6,5,6,22,5,5,Master,Male,Portugal,Portugal,Before Pandemic,2020,Married,Design
+5,6,5,1,6,6,1,6,3,5,3,4,4,3,5,6,7,5,6,5,5,7,6,6,4,5,34,7,7,Bachelor,Male,Portugal,Portugal,2022,Still working,Married,Engineering
+6,6,4,3,3,5,3,3,4,3,4,4,5,4,4,4,4,4,4,5,5,3,4,4,5,5,28,4,4,Bachelor,Male,Portugal,Portugal,2023,2023,Single,Other
+5,5,3,3,3,5,3,5,5,3,4,3,4,4,4,5,5,4,5,5,5,5,4,3,1,2,32,6,5,Professional education,Female,Portugal,Portugal,2020,2023,Married,"Finance (Banks, Insurance, Brokers)"
+6,5,5,4,5,3,2,6,2,2,2,2,2,6,6,6,5,6,6,5,6,3,2,5,3,3,25,5,6,Professional education,Female,Portugal,Portugal,2021,2023,Married,
+5,5,4,3,5,5,3,5,6,5,4,5,6,5,6,5,5,5,5,4,5,5,4,5,6,5,32,4,5,PhD,Female,Portugal,Portugal,2021,2021,Married,Entertainment
+5,5,3,3,5,4,4,5,4,3,5,5,4,4,4,3,5,4,5,4,3,4,4,4,3,4,24,4,2,Master,Male,Portugal,Portugal,2020,2022,Single,IT
+2,2,5,4,2,1,6,5,2,3,1,2,5,2,6,5,1,4,6,5,6,1,1,5,1,1,26,5,5,Bachelor,Male,Other,Other,Before Pandemic,2023,Single,IT
+6,7,6,3,2,4,4,6,3,3,2,2,2,5,6,4,5,6,7,6,6,1,2,3,2,1,30,4,2,Master,Male,Portugal,Portugal,2019,Still working,Single,Design
+6,6,6,4,3,4,3,3,4,4,3,4,5,6,5,5,5,5,6,4,5,3,4,5,5,5,36,6,4,High school,Male,Other,Portugal,2020,2020,Married,
+6,6,5,7,3,2,2,1,1,7,2,6,2,7,7,6,1,7,5,6,7,1,1,1,1,2,28,7,7,Bachelor,Male,Portugal,Portugal,2020,2022,Married,Education
+7,7,7,4,5,2,2,7,5,5,2,6,5,5,5,7,7,7,6,5,6,2,2,3,1,2,32,6,7,Bachelor,Female,Portugal,Portugal,2020,2023,Married,
+5,5,6,4,5,4,3,4,3,5,3,3,3,4,5,4,3,5,3,5,4,3,4,4,2,2,28,7,5,Bachelor,Male,Portugal,Portugal,2021,2023,Single,Marketing
+6,6,6,4,4,5,4,4,5,5,4,5,4,5,6,5,5,5,5,4,4,5,4,4,5,6,30,6,5,Bachelor,Male,Portugal,Portugal,2019,Still working,Married,Design
+5,5,3,3,5,5,3,5,5,5,3,5,5,5,5,5,5,4,4,4,4,4,4,4,4,4,26,4,4,Bachelor,Male,Portugal,Portugal,2020,2020,Married,
+6,5,5,4,3,4,3,3,3,3,3,3,3,4,5,4,4,6,4,5,5,2,2,3,2,2,28,5,4,Master,Female,Portugal,Portugal,2021,2023,Married,Design
+5,6,3,3,5,6,3,6,6,5,2,5,6,6,5,6,6,6,5,6,6,6,6,5,6,7,34,7,6,High school,Male,Portugal,Portugal,2020,2023,Married,Marketing
+5,4,4,5,4,3,2,6,4,4,5,5,4,4,3,4,4,5,3,5,5,3,5,4,3,5,24,4,5,Bachelor,Male,Other,Other,2020,2021,Single,Design
+2,5,5,4,7,6,4,4,6,4,3,6,2,4,5,4,5,4,5,5,4,3,4,4,3,4,25,5,6,Bachelor,Male,Other,Other,2022,Still working,Married,"Finance (Banks, Insurance, Brokers)"
+4,5,3,3,5,4,3,5,6,4,3,4,5,5,5,4,4,4,4,5,5,5,5,5,5,5,26,4,4,Master,Female,Portugal,Portugal,2019,2020,Single,Health Sector
+2,3,5,5,3,4,3,4,4,3,5,2,2,4,4,3,3,7,4,4,6,7,7,6,6,5,30,7,7,Professional education,Female,Other,Other,2023,Still working,Married,Engineering
+1,2,6,5,4,6,3,3,3,4,4,6,7,7,5,5,6,3,3,5,3,6,6,5,6,5,28,5,5,Bachelor,Male,Other,Other,2020,2022,Married,Marketing
+5,3,2,4,5,3,3,6,5,5,5,4,5,5,6,3,5,6,6,4,6,5,4,6,4,5,35,6,5,Bachelor,Male,Other,Other,Before Pandemic,2022,Married,Entertainment
+7,7,2,2,4,6,3,4,7,6,4,4,2,7,5,4,3,6,5,4,6,5,6,3,5,6,32,7,7,PhD,Female,Other,Other,Before Pandemic,Still working,Married,Lawyer
+4,4,3,4,4,5,2,4,5,5,3,6,4,5,4,5,6,5,4,5,5,4,6,5,4,6,35,5,5,Bachelor,Male,Other,Other,2020,2022,Married,Entertainment
+3,5,3,6,6,4,2,6,4,7,3,4,7,4,1,5,6,3,4,4,4,4,4,4,3,4,29,6,5,Bachelor,Female,Portugal,Portugal,2021,2022,Single,Culture Sector
+7,6,1,2,6,6,1,7,6,7,1,6,6,7,7,6,6,6,7,6,6,7,6,7,6,6,42,6,6,High school,Female,Other,Other,2019,2019,Married,
+6,7,1,1,7,7,1,7,7,7,1,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,32,7,7,Bachelor,Female,Other,Other,2021,2021,Married,Telemarketing
+5,4,2,3,5,4,2,5,4,5,4,6,5,5,4,6,5,5,5,4,6,5,4,6,5,6,35,5,5,Bachelor,Male,Portugal,Portugal,2019,2022,Married,Entertainment
+5,5,3,3,5,5,4,4,5,4,2,5,5,5,5,5,5,4,5,5,5,1,1,1,1,1,33,3,3,Professional education,Male,Portugal,Portugal,2019,2019,Single,IT
+5,6,4,3,5,4,2,5,4,7,2,4,7,5,3,6,7,6,3,4,6,4,7,6,7,6,27,5,6,Professional education,Male,Other,Other,2020,2022,Single,Education
+3,4,5,3,2,2,4,4,1,5,3,4,3,4,2,5,3,2,4,3,6,1,2,2,3,3,32,3,4,Professional education,Female,Other,Other,2023,Still working,Married,Other
+6,3,5,2,5,4,3,6,3,3,5,4,3,5,6,5,5,3,3,2,3,2,3,3,2,3,26,5,4,Bachelor,Female,Portugal,Portugal,2020,2023,Married,Education
+5,6,3,3,5,5,2,5,6,6,3,5,6,6,5,5,5,5,6,5,5,5,6,5,5,6,43,5,5,Master,Male,Portugal,Portugal,Before Pandemic,Still working,Married,"Finance (Banks, Insurance, Brokers)"
+6,5,2,3,6,5,3,6,5,6,3,5,6,6,5,6,5,6,5,5,5,6,5,6,5,5,43,5,5,Master,Male,Portugal,Portugal,Before Pandemic,2023,Married,"Finance (Banks, Insurance, Brokers)"
+6,6,3,2,6,5,2,5,5,5,2,5,5,5,6,5,6,6,5,6,5,5,5,6,5,6,44,5,5,Bachelor,Male,Portugal,Portugal,Before Pandemic,2023,Married,IT
+6,5,2,3,6,5,2,5,6,6,3,6,5,6,5,6,5,5,6,5,5,5,5,6,6,5,43,6,6,Bachelor,Male,Portugal,Portugal,Before Pandemic,2023,Married,Education
+6,5,2,2,6,5,3,6,5,6,3,5,6,6,6,5,5,6,5,5,5,5,5,5,6,5,44,5,6,Bachelor,Male,Portugal,Portugal,Before Pandemic,2022,Married,IT
+6,6,3,2,6,5,2,5,5,6,3,6,5,6,5,6,5,5,4,5,6,5,6,5,5,6,45,5,6,Bachelor,Male,Portugal,Portugal,Before Pandemic,2023,Married,"Finance (Banks, Insurance, Brokers)"
+6,5,2,3,6,5,3,6,5,5,2,5,5,5,6,5,5,5,5,6,5,5,5,6,5,6,43,6,6,Bachelor,Male,Portugal,Portugal,Before Pandemic,Still working,Married,Education
+5,6,3,3,5,6,3,5,6,5,2,5,6,5,6,5,6,6,5,5,5,5,5,6,6,5,43,6,6,Bachelor,Male,Portugal,Portugal,Before Pandemic,2023,Married,IT
+6,5,2,3,6,5,3,6,5,6,3,5,5,6,5,6,5,6,5,5,5,5,6,5,5,6,44,5,5,Bachelor,Male,Portugal,Portugal,Before Pandemic,Still working,Married,"Finance (Banks, Insurance, Brokers)"
+6,5,3,2,6,5,3,5,6,6,2,5,5,6,6,5,5,5,5,6,6,5,6,6,5,6,43,5,6,Bachelor,Male,Portugal,Portugal,Before Pandemic,2023,Married,"Finance (Banks, Insurance, Brokers)"
+4,6,7,4,4,4,4,4,5,3,3,5,6,4,5,5,4,3,5,4,3,4,4,4,5,4,39,5,4,Bachelor,Male,Portugal,Portugal,Before Pandemic,2019,Married,Design
+6,5,6,6,5,4,3,6,4,3,3,4,3,4,5,5,4,6,5,4,4,6,5,6,6,5,28,6,5,Bachelor,Female,Other,Other,2019,Still working,Married,Engineering
+5,4,7,2,6,6,3,6,1,1,3,1,4,4,5,5,1,5,5,5,5,6,5,5,1,1,25,5,5,Bachelor,Female,Portugal,Portugal,Before Pandemic,2021,Married,
+5,4,2,1,7,5,5,5,4,6,4,7,6,4,3,5,6,5,2,4,5,5,4,5,7,6,26,5,4,Bachelor,Female,Other,Other,2020,2022,Single,Telecommunications
+7,7,7,5,2,3,3,1,1,4,1,1,1,7,7,7,7,7,7,7,7,2,2,2,2,2,40,7,7,PhD,Male,Portugal,Portugal,2020,2023,Married,Education
+4,5,2,3,4,5,2,5,4,4,3,6,5,4,5,6,5,4,5,6,5,4,5,6,5,4,33,5,5,Bachelor,Female,Portugal,Portugal,Before Pandemic,2019,Married,Engineering
+4,5,2,3,4,5,2,5,4,4,3,6,5,4,5,6,5,4,5,6,5,4,5,6,5,4,33,5,5,Bachelor,Female,Portugal,Portugal,Before Pandemic,Still working,Married,Engineering
+4,5,2,3,4,5,2,5,4,4,3,6,5,4,5,6,5,4,5,6,5,4,5,6,5,4,33,5,5,Bachelor,Female,Portugal,Portugal,Before Pandemic,Still working,Married,Engineering
+4,5,2,3,4,5,2,5,4,4,3,6,5,4,5,6,5,4,5,6,5,4,5,6,5,4,33,5,5,Bachelor,Female,Portugal,Portugal,Before Pandemic,Still working,Married,Engineering
+6,5,2,3,5,6,3,5,6,5,2,5,5,5,5,6,5,5,6,5,5,5,5,6,5,5,43,5,5,Bachelor,Male,Portugal,Portugal,Before Pandemic,Still working,Married,IT
+5,6,3,3,5,5,2,6,5,5,3,6,5,5,6,5,5,6,5,5,5,5,6,5,5,6,44,5,6,Master,Male,Portugal,Portugal,Before Pandemic,2023,Married,"Finance (Banks, Insurance, Brokers)"
+5,6,2,3,5,5,2,5,5,5,3,6,5,5,6,5,5,5,5,6,5,5,6,5,5,6,42,5,5,Master,Male,Portugal,Portugal,Before Pandemic,2023,,Education
+5,5,2,3,5,6,3,6,5,5,3,6,5,6,5,6,5,5,5,6,5,6,5,6,5,6,41,6,5,Master,Female,Portugal,Portugal,Before Pandemic,Still working,Married,IT
+5,6,3,3,6,6,2,5,6,6,3,6,5,6,5,5,5,5,6,5,5,5,5,6,6,5,42,5,6,Master,Female,Portugal,Portugal,Before Pandemic,Still working,Married,"Finance (Banks, Insurance, Brokers)"
+5,5,2,3,6,5,2,5,5,6,3,5,5,6,5,6,5,5,6,6,5,5,6,5,5,5,39,5,5,Master,Female,Portugal,Portugal,Before Pandemic,Still working,Married,"Finance (Banks, Insurance, Brokers)"
+6,5,2,3,5,6,2,5,6,6,3,5,5,6,5,6,5,5,6,6,5,5,5,6,5,6,41,6,5,Master,Female,Portugal,Portugal,Before Pandemic,2023,Married,Education
+4,4,5,5,2,5,2,6,3,3,2,3,3,6,6,6,5,6,6,5,5,3,3,3,3,2,25,5,6,Bachelor,Male,Other,Other,Before Pandemic,2021,Single,"Finance (Banks, Insurance, Brokers)"
+6,5,3,3,5,5,2,5,5,5,2,5,6,6,5,6,5,5,6,5,6,5,6,5,5,6,42,6,6,Master,Female,Portugal,Portugal,Before Pandemic,Still working,Married,"Finance (Banks, Insurance, Brokers)"
+5,6,3,3,6,5,2,6,5,6,3,6,5,5,5,6,5,5,6,5,5,5,6,5,5,6,44,6,6,Master,Female,Portugal,Portugal,Before Pandemic,2023,Married,Education
+5,5,2,3,6,5,2,5,5,5,3,6,5,5,6,5,5,5,5,6,5,6,5,5,6,5,45,6,6,Master,Female,Portugal,Portugal,Before Pandemic,Still working,Married,IT
+4,5,2,3,4,5,2,5,4,4,3,6,5,4,5,6,5,4,5,6,5,4,5,6,5,4,33,5,5,Bachelor,Female,Portugal,Portugal,Before Pandemic,Still working,Married,Engineering
+4,5,2,3,4,5,2,5,4,4,3,6,5,4,5,6,5,4,5,6,5,4,5,6,5,4,33,5,5,Bachelor,Female,Portugal,Portugal,Before Pandemic,Still working,Married,Engineering
+4,5,2,3,4,5,2,5,4,4,3,6,5,4,5,6,5,4,5,6,5,4,5,6,5,4,33,5,5,Bachelor,Female,Portugal,Portugal,,Still working,Married,Engineering
+4,5,2,3,4,5,2,5,4,5,2,5,4,4,5,6,5,4,5,6,5,4,5,6,5,4,33,5,5,Bachelor,Female,Portugal,Portugal,Before Pandemic,Still working,Married,Engineering
+4,5,2,3,4,5,2,5,4,4,3,6,5,4,5,6,5,4,5,6,5,4,5,6,5,4,33,5,5,Bachelor,Female,Portugal,Portugal,Before Pandemic,Still working,Married,Engineering
+7,6,6,4,2,5,2,3,2,2,5,2,3,6,6,7,6,6,6,5,6,2,2,1,1,2,30,6,5,Bachelor,Male,Other,Other,2019,Still working,Married,Design
+4,4,4,4,4,5,3,5,5,5,4,6,5,4,5,5,5,4,4,4,3,3,2,2,1,1,25,4,4,Bachelor,Male,Other,Other,2019,2022,Single,Public administration
+7,7,7,6,2,1,1,2,1,5,3,3,4,6,5,7,1,7,4,4,5,2,1,4,5,1,32,7,5,Professional education,Female,Portugal,Portugal,2021,Still working,Married,IT
+4,5,3,3,2,2,5,2,2,2,6,2,2,2,2,2,2,5,6,5,4,1,1,1,1,1,30,5,5,Professional education,Male,Other,Other,2020,2022,Married,Telemarketing
+7,5,7,1,5,6,4,1,4,4,4,4,4,4,5,4,1,5,4,1,4,7,7,7,7,4,28,4,4,Professional education,Female,Portugal,Portugal,2021,Still working,Married,Architect
+2,2,6,3,3,2,6,2,2,5,6,5,5,2,2,2,2,2,2,2,2,1,1,4,3,4,28,3,4,Bachelor,Male,Other,Other,2019,2020,Non-marital partnership,Design
+5,5,4,3,6,5,4,5,5,5,3,5,5,5,4,5,5,5,4,4,4,5,5,5,4,5,36,5,5,Bachelor,Male,Portugal,Portugal,2021,2021,Married,
+5,6,3,1,6,6,5,1,1,4,3,4,3,6,3,5,2,6,3,6,3,4,2,2,5,3,30,6,4,Bachelor,Male,Other,Other,2020,Still working,Single,Other
+4,4,4,4,5,5,2,4,3,2,6,2,2,2,2,2,2,5,5,5,5,2,2,2,2,2,27,4,4,Bachelor,Male,Other,Other,2020,2023,Non-marital partnership,Entertainment
+6,5,5,6,4,5,4,6,3,5,5,5,6,5,3,6,5,3,6,5,5,6,4,5,6,3,26,4,5,Bachelor,Male,Other,Other,Before Pandemic,Still working,Married,"Finance (Banks, Insurance, Brokers)"
+6,5,6,6,3,5,3,4,6,6,5,5,6,6,4,5,4,5,4,5,3,4,6,4,4,3,32,6,5,PhD,Male,Other,Other,2019,2023,Married,Education
+6,5,5,6,6,4,3,5,3,5,5,6,4,6,4,6,6,5,7,4,4,5,4,6,3,5,29,5,6,Master,Male,Other,Other,2020,Still working,Married,Lawyer
+5,4,4,4,4,5,4,4,4,5,4,5,5,5,5,4,4,5,4,4,4,5,4,4,4,4,32,4,4,Professional education,Male,Portugal,Other,2023,Still working,Divorced,Telemarketing
+5,4,2,2,5,3,3,3,7,3,3,5,4,5,4,5,6,6,3,5,7,6,5,4,5,3,25,5,4,Bachelor,Male,Other,Other,2019,2021,Married,Education
+3,3,5,5,3,3,5,3,3,4,4,3,3,4,3,3,3,4,3,3,3,4,3,3,3,3,32,4,4,Professional education,Male,Portugal,Portugal,2019,2021,Married,Lawyer
+6,5,4,6,7,4,3,6,5,6,3,3,5,2,3,5,4,5,3,4,5,4,6,5,3,2,31,5,5,Bachelor,Male,Portugal,Portugal,2021,2023,Married,Architect
+3,3,6,3,3,4,4,2,4,4,4,4,2,5,3,4,3,3,3,4,4,3,4,3,3,4,22,5,5,Bachelor,Male,Other,Other,2022,2021,Divorced,IT
+6,5,4,4,5,4,5,5,6,5,5,2,5,4,6,3,4,4,6,3,3,6,4,3,3,5,32,5,4,Bachelor,Female,Portugal,Portugal,2020,2020,Married,Health Sector
+6,5,4,3,5,5,5,4,5,5,4,5,4,5,4,5,4,2,3,5,4,2,3,5,6,5,31,7,7,Bachelor,Male,Portugal,Portugal,Before Pandemic,Still working,Married,Culture Sector
+6,5,4,3,5,3,5,3,4,5,4,3,5,5,4,6,5,5,3,7,5,4,3,4,4,5,46,7,7,Professional education,Male,Portugal,Portugal,2021,Still working,Married,Engineering
+5,5,4,4,2,2,3,2,4,4,4,3,4,3,4,5,4,6,5,5,5,3,2,4,1,4,35,5,4,Bachelor,Male,Portugal,Portugal,2020,2023,Married,"Finance (Banks, Insurance, Brokers)"
+5,5,4,2,3,3,2,3,4,5,4,4,3,4,4,4,3,6,5,4,4,4,1,3,2,3,32,5,5,Bachelor,Male,Portugal,Portugal,2019,2022,Married,"Finance (Banks, Insurance, Brokers)"
+5,5,4,3,3,3,3,2,4,6,4,2,4,3,3,5,4,5,5,5,4,6,3,4,2,4,34,4,5,Bachelor,Male,Portugal,Portugal,2019,2022,Married,"Finance (Banks, Insurance, Brokers)"
+5,5,4,2,3,3,4,2,4,5,3,2,4,2,3,3,3,4,4,5,6,4,1,2,2,4,32,6,4,Professional education,Male,Portugal,Portugal,2020,2022,Single,Engineering
+5,4,4,4,3,4,3,3,4,5,4,5,5,3,4,4,4,4,5,4,5,5,3,3,4,5,30,6,5,High school,Male,Portugal,Portugal,2020,2023,Single,Engineering
+5,4,4,3,3,4,3,2,3,4,4,4,3,3,4,5,5,5,4,5,5,5,2,2,2,4,30,4,5,High school,Female,Portugal,Portugal,2023,,Single,Telemarketing
+6,4,4,3,3,4,1,2,4,5,3,3,3,3,3,3,4,4,5,6,4,5,3,2,2,4,32,4,5,Bachelor,Female,Portugal,Portugal,2019,2022,Married,Architect
+6,4,3,3,4,4,5,4,3,4,4,3,2,2,5,4,4,4,4,5,3,4,3,2,1,4,32,5,6,Professional education,Female,Portugal,Portugal,2019,2022,Married,Telemarketing
+6,4,4,4,3,4,4,3,4,3,6,4,4,3,5,4,5,5,4,5,4,3,1,2,1,4,34,,6,Bachelor,Female,Portugal,Portugal,2020,2022,Married,Design
+5,4,4,3,4,4,3,4,4,5,4,4,4,2,5,5,5,4,4,5,3,2,3,3,3,5,35,5,6,Professional education,Female,Portugal,Portugal,2019,2022,Married,Public administration
+6,5,4,3,5,6,6,4,5,5,4,5,3,5,4,6,5,3,3,5,4,4,5,4,5,4,36,5,6,Bachelor,Male,Portugal,Portugal,2021,2023,Married,Education
+5,4,6,2,5,3,3,5,4,5,4,2,4,6,5,5,3,4,6,3,2,6,4,3,4,5,35,5,4,Bachelor,Male,Portugal,Portugal,2020,2020,Divorced,Entertainment
+6,5,3,5,4,5,1,5,4,5,4,4,1,4,4,2,3,4,4,5,5,5,4,3,5,5,32,5,4,Professional education,Male,Portugal,Portugal,2020,2019,Divorced,Engineering
+5,3,3,5,5,4,3,3,3,5,4,5,4,5,5,4,5,4,5,3,4,5,3,5,4,6,36,7,7,Professional education,Male,Portugal,Portugal,2021,2022,Married,Education
+6,4,5,3,4,2,2,4,6,4,3,4,4,4,3,4,5,5,4,5,4,7,2,5,4,4,41,6,7,Bachelor,Male,Portugal,Portugal,2020,2023,Married,Public administration
+3,2,4,3,3,4,5,5,2,3,4,4,3,5,6,5,4,3,6,5,4,4,2,5,4,5,37,6,5,Bachelor,Male,Portugal,Portugal,2020,Still working,Divorced,Engineering
+5,5,5,3,5,3,6,4,5,4,3,2,2,5,4,5,3,5,6,3,3,5,4,2,2,5,32,5,4,Professional education,Male,Portugal,Portugal,2019,2020,Married,Entertainment
+2,3,4,5,3,5,3,6,4,4,5,2,5,2,4,5,4,3,4,5,4,2,4,5,4,3,51,6,5,Bachelor,Female,Portugal,Portugal,2020,2023,Married,Engineering
+5,4,2,3,4,5,5,4,4,5,3,5,6,4,5,5,7,5,3,5,6,4,5,6,4,5,26,4,5,Bachelor,Male,Other,Other,2019,2022,Married,Entertainment
+4,3,5,6,4,6,3,4,3,4,3,4,2,2,5,5,3,5,4,6,7,4,5,4,3,2,32,5,4,High school,Male,Portugal,Portugal,2019,2021,Divorced,Engineering
+5,4,3,3,6,5,3,4,4,5,4,4,4,5,4,4,4,4,4,4,4,4,4,4,4,4,31,3,3,High school,Male,Portugal,Portugal,2020,2020,Married,Design
+4,2,3,4,6,4,5,4,5,7,4,5,4,5,3,4,4,5,6,5,4,4,5,3,4,4,39,5,6,Bachelor,Male,Portugal,Portugal,2020,Still working,Divorced,Design
+6,3,2,4,4,5,3,4,5,4,4,5,3,3,4,3,5,5,5,3,5,5,3,6,3,4,42,7,7,Bachelor,Female,Portugal,Portugal,2020,2023,Married,Telecommunications
+6,6,2,2,6,7,1,6,7,5,2,7,6,6,6,6,6,7,5,6,7,5,6,5,7,5,29,6,6,Bachelor,Female,Portugal,Portugal,2021,Still working,Married,Engineering
+6,6,2,2,6,6,2,6,7,7,1,7,6,6,6,5,6,5,6,6,5,6,6,7,7,6,29,6,6,Bachelor,Female,Portugal,Portugal,2020,Still working,Married,Engineering
+6,6,3,1,6,6,2,6,6,6,2,7,7,6,6,6,6,6,6,6,7,6,6,6,7,5,28,6,6,Bachelor,Male,Portugal,Portugal,2021,2023,Married,Public administration
+5,5,4,2,6,5,4,5,5,5,4,6,5,4,5,4,6,6,5,4,6,4,6,5,4,6,33,5,5,Bachelor,Male,Portugal,Portugal,2020,2022,Married,Entertainment
+5,6,4,3,6,4,2,2,1,6,3,5,6,6,6,5,5,5,6,7,6,1,1,2,3,4,35,4,7,Professional education,Male,Portugal,Portugal,2020,2023,Married,Marketing
+4,3,3,3,4,5,2,4,5,5,5,5,5,4,5,4,5,4,5,5,6,5,5,4,6,5,35,5,5,Bachelor,Male,Portugal,Portugal,2020,2022,Married,Entertainment
+5,5,3,3,5,5,3,5,5,5,3,5,5,5,5,5,5,6,6,5,6,6,6,5,5,5,28,5,5,Bachelor,Female,Portugal,Portugal,2020,2022,Married,Culture Sector
+6,5,6,1,5,5,3,7,6,3,4,5,4,7,6,5,3,6,5,5,5,5,5,4,4,5,22,6,6,Bachelor,Female,Portugal,Portugal,2022,Still working,Single,Engineering
+7,6,7,7,1,4,1,1,1,4,1,1,1,7,7,7,1,7,7,7,4,4,3,5,1,4,38,7,7,Bachelor,Male,Portugal,Portugal,Before Pandemic,Still working,Married,Engineering
+5,5,3,3,4,4,4,4,4,4,4,3,4,4,3,3,4,4,4,4,4,4,5,6,6,5,31,4,4,PhD,Male,Portugal,Portugal,2020,2022,Married,Design
+6,6,5,5,2,2,2,1,1,2,2,2,2,5,6,5,5,5,6,6,5,1,1,2,1,1,29,6,5,Bachelor,Male,Other,Portugal,2020,Still working,Single,Lawyer
+7,4,4,1,3,4,3,4,4,4,4,4,4,3,2,3,4,4,4,4,4,1,3,1,1,3,18,4,2,High school,Male,Portugal,Portugal,2022,2023,Single,Other
+5,5,4,4,5,4,3,5,4,4,3,5,5,5,4,5,4,5,5,5,5,5,5,5,4,4,25,5,5,Bachelor,Male,Portugal,Portugal,2019,Still working,Single,Engineering
+7,7,1,1,7,7,1,7,7,7,1,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,28,7,7,Professional education,Female,Portugal,Portugal,Before Pandemic,Still working,Married,Public administration
+7,6,7,6,2,1,3,2,2,5,6,4,4,5,5,7,2,6,4,3,5,1,2,1,1,1,26,4,5,Bachelor,Male,Portugal,Portugal,2022,2023,Single,Engineering
+6,6,7,5,2,3,3,5,3,4,2,3,1,6,6,6,4,7,7,7,7,1,2,3,1,1,32,6,6,Bachelor,Male,Portugal,Portugal,2020,2023,Married,IT
+7,6,5,5,5,5,5,5,2,7,6,7,7,5,6,7,5,3,3,5,5,1,2,5,3,4,29,6,5,Bachelor,Male,Portugal,Portugal,2020,2023,Married,Architect
+5,6,5,3,3,6,4,4,4,4,5,6,4,6,4,4,5,6,3,5,4,6,4,3,5,4,28,5,4,PhD,Male,Portugal,Portugal,Before Pandemic,Still working,Married,Education
+6,5,2,2,4,5,2,6,5,5,2,7,6,5,6,7,6,5,7,5,5,5,6,7,5,6,44,4,5,Bachelor,Female,Portugal,Portugal,2019,2021,Married,Telemarketing
+6,6,4,4,5,4,4,4,3,5,3,4,4,6,5,6,6,6,5,5,4,2,3,2,3,1,28,6,5,PhD,Male,Portugal,Portugal,2022,2023,Married,
+6,6,5,5,3,3,2,3,3,3,3,3,4,4,5,5,5,5,5,4,5,3,3,2,2,2,30,5,6,Master,Male,Portugal,Portugal,2022,Still working,Married,Design
+5,5,5,6,3,3,4,3,3,3,5,4,4,4,4,3,4,4,3,3,3,5,5,4,3,3,26,6,6,Bachelor,Female,Portugal,Portugal,2019,2020,Single,Architect
+5,4,3,2,5,5,5,5,4,3,2,5,5,4,5,3,1,5,5,5,5,1,2,2,1,1,22,5,5,Professional education,Male,Other,Other,Before Pandemic,2022,Single,Other
+5,4,2,3,2,4,3,4,5,3,4,5,5,4,5,4,5,4,4,5,6,3,4,4,6,5,28,5,6,High school,Female,Portugal,Portugal,2019,2022,Married,Telemarketing
+5,5,4,6,4,5,3,4,5,5,3,5,5,5,5,4,4,4,5,4,5,4,4,4,5,4,26,5,5,Professional education,Female,Portugal,Portugal,Before Pandemic,Still working,Single,Architect
+7,7,1,1,7,7,1,7,7,7,1,7,7,7,7,7,7,7,7,7,7,7,7,7,6,6,28,7,7,Master,Female,Portugal,Portugal,2019,2019,Married,"Finance (Banks, Insurance, Brokers)"
+6,7,6,7,1,1,2,2,2,4,2,5,4,7,6,5,6,6,6,7,6,2,1,2,3,3,28,6,7,PhD,Male,Portugal,Portugal,2019,2022,Married,Architect
+7,7,6,4,7,1,1,7,4,7,1,7,7,6,7,7,7,6,7,7,7,5,5,4,5,5,29,7,7,Bachelor,Female,Other,Other,2021,2023,Married,Engineering
+7,7,7,1,5,6,2,7,7,1,4,5,6,5,6,6,7,4,5,6,5,6,7,7,7,4,35,4,5,PhD,Male,Portugal,Portugal,2021,2022,Married,Public administration
+6,5,2,3,6,5,2,7,7,6,1,6,6,6,5,7,6,6,7,5,7,6,7,5,7,6,34,6,5,PhD,Male,Portugal,Portugal,2021,2022,Married,Entertainment
+7,7,1,1,1,1,1,7,7,2,1,7,7,7,7,7,7,7,7,7,7,1,2,5,1,2,29,7,7,Bachelor,Female,Other,Other,2020,2023,Married,Engineering
+4,3,4,5,3,4,5,4,3,4,3,6,5,6,5,5,4,3,4,4,4,4,4,4,4,4,26,4,5,PhD,Prefer no to say,Portugal,Portugal,2022,2020,Single,IT
+7,5,4,3,1,1,2,6,1,1,1,7,4,7,7,7,1,7,5,7,1,2,1,1,1,2,30,7,7,PhD,Male,Portugal,Portugal,2020,Still working,Married,Health Sector
+4,5,5,4,4,7,4,5,3,2,2,4,6,4,5,5,3,2,4,5,3,5,4,3,2,1,30,5,6,Bachelor,Male,Other,Other,2021,Still working,Married,Engineering
+7,7,6,5,5,5,3,6,5,4,3,4,3,3,3,4,5,5,5,5,5,1,1,1,1,1,28,4,4,Professional education,Female,Portugal,Portugal,Before Pandemic,2022,Married,Design
+3,6,4,3,6,4,2,6,3,6,5,6,5,7,5,6,4,3,5,6,4,4,3,4,3,4,36,5,6,Bachelor,Female,Portugal,Portugal,2021,2023,Married,IT
+7,4,6,3,3,4,4,5,4,7,4,5,4,4,6,3,5,6,5,5,4,4,3,4,4,2,37,5,4,PhD,Male,Portugal,Portugal,2020,2023,Married,"Finance (Banks, Insurance, Brokers)"
+2,5,7,4,5,4,3,4,5,6,5,2,2,6,4,4,4,4,4,6,6,2,3,7,1,4,35,5,4,Bachelor,Female,Portugal,Portugal,2021,Still working,Married,IT
+5,5,7,4,7,4,3,3,2,3,5,4,5,5,6,5,4,2,3,6,7,1,2,2,3,3,38,5,6,Bachelor,Female,Portugal,Portugal,2020,2023,Married,IT
+7,1,5,1,3,2,4,5,2,5,6,6,7,3,3,1,2,7,2,2,3,6,4,3,6,1,38,6,4,Bachelor,Female,Portugal,Portugal,2021,2023,Married,IT
+5,4,7,5,1,1,1,7,4,4,7,6,2,1,1,7,1,1,4,6,5,7,2,2,6,7,38,6,5,Bachelor,Male,Portugal,Portugal,2020,Still working,Married,IT
+4,2,7,1,2,5,7,1,6,3,4,4,2,4,1,6,1,7,3,2,6,6,2,6,7,7,39,5,4,PhD,Male,Portugal,Portugal,2021,2023,Married,Lawyer
+6,5,7,4,3,2,1,2,3,2,2,2,3,4,6,4,5,6,7,5,5,4,4,4,7,4,38,5,4,Bachelor,Male,Portugal,Portugal,2020,2022,Married,IT
+5,6,7,4,3,2,1,2,3,4,3,2,3,2,3,4,3,6,6,5,5,4,4,4,5,2,39,6,5,PhD,Female,Portugal,Portugal,2020,2023,Married,Public administration
+4,5,3,3,5,5,3,5,5,4,4,4,5,5,4,4,4,5,5,5,5,4,4,5,5,5,30,5,5,Bachelor,Male,Portugal,Portugal,2019,Still working,Married,
+4,6,7,3,2,1,1,2,3,2,1,2,2,4,4,5,4,6,7,5,5,4,4,4,2,2,41,5,4,PhD,Male,Portugal,Portugal,2020,2023,Married,Entertainment
+6,4,7,4,2,2,1,3,2,6,3,2,2,5,3,3,4,6,5,7,7,3,4,4,5,2,39,6,5,PhD,Male,Portugal,Portugal,2020,2023,Married,IT
+6,6,7,4,5,6,1,3,2,6,3,2,1,4,5,5,3,6,3,3,5,2,2,4,3,1,42,5,6,PhD,Male,Portugal,Portugal,2021,2023,Married,IT
+6,6,6,3,7,2,4,2,3,5,3,2,1,5,5,4,5,6,4,6,6,4,5,4,4,3,43,6,6,PhD,Male,Portugal,Portugal,2019,2023,Married,"Finance (Banks, Insurance, Brokers)"
+7,7,7,3,5,6,4,4,4,5,3,2,1,4,5,6,4,5,4,4,7,3,4,2,4,4,43,6,6,PhD,Male,Portugal,Portugal,2019,2023,Married,IT
+7,6,6,2,6,3,2,3,2,6,2,1,2,4,4,6,6,5,6,7,6,5,4,3,3,3,43,6,6,PhD,Male,Portugal,Portugal,2021,2023,Married,IT
+5,6,5,4,5,4,3,5,4,4,3,4,5,4,6,4,4,5,4,5,5,4,4,4,3,3,35,6,6,Bachelor,Female,Portugal,Portugal,Before Pandemic,Still working,Married,IT
+5,5,6,5,3,3,3,4,3,7,1,7,7,6,6,6,4,7,6,4,7,3,2,4,5,2,32,4,3,Professional education,Male,Portugal,Portugal,2020,Still working,Married,IT
+5,4,3,4,3,5,4,4,4,4,4,4,3,5,6,4,5,5,3,6,3,5,4,5,3,5,32,4,4,High school,Male,Portugal,Portugal,2020,2023,Married,
+2,3,4,5,3,4,3,5,4,2,5,3,3,4,4,3,5,4,5,4,5,3,3,4,5,5,30,5,4,Middle school,Female,Portugal,Other,2019,2020,Divorced,Education
+6,6,5,5,2,2,2,3,2,4,2,3,3,6,6,6,6,6,5,6,6,1,1,1,1,1,36,6,6,Bachelor,Male,Portugal,Portugal,2019,Still working,Married,Lawyer
+7,7,7,6,2,2,2,2,2,3,2,2,2,6,7,6,7,7,7,7,7,1,1,1,1,1,36,6,5,Bachelor,Male,Portugal,Portugal,2020,Still working,Married,"Finance (Banks, Insurance, Brokers)"
+6,5,2,2,6,6,3,6,6,7,3,6,7,5,5,6,6,6,7,6,7,6,4,6,5,4,37,5,5,High school,Male,Portugal,Portugal,2021,2022,Married,Lawyer
+5,6,3,2,6,7,2,5,7,6,4,6,6,6,5,6,5,5,4,6,5,4,5,6,5,6,50,5,5,Bachelor,Female,Portugal,Portugal,2021,2021,Married,Engineering
+4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,27,4,4,Bachelor,Female,Other,Other,2020,2022,Single,
+6,6,2,3,6,6,2,4,7,6,3,4,6,6,4,4,6,6,6,4,5,7,4,5,6,6,27,5,6,Bachelor,Female,Portugal,Portugal,2019,2021,Married,Telemarketing
+4,5,4,3,4,4,4,4,4,4,3,4,5,5,4,5,4,4,4,4,4,4,4,4,4,4,25,4,4,Bachelor,Male,Other,Other,2022,2022,Single,
+5,6,2,2,6,6,3,5,6,6,4,5,7,5,4,6,5,6,3,6,6,6,6,5,7,5,33,5,5,Bachelor,Male,Portugal,Portugal,2020,2022,Married,Health Sector
+5,5,2,1,6,6,2,6,6,6,4,6,6,7,7,5,6,7,7,6,6,6,5,5,7,6,33,6,5,Bachelor,Female,Portugal,Portugal,2020,2022,Married,Design
+4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,20,5,5,High school,Male,Other,Other,2021,2021,Married,
+7,5,2,1,4,6,3,6,5,6,4,5,6,6,6,5,6,5,6,5,6,4,5,3,6,6,26,5,5,Bachelor,Male,Portugal,Portugal,2022,2023,Married,Design
+7,6,3,1,5,5,3,5,7,5,2,4,5,6,5,5,6,5,6,6,6,6,5,7,5,6,53,5,5,Bachelor,Male,Portugal,Portugal,2020,2022,Married,Design
+4,4,4,4,4,4,4,4,4,4,3,4,4,4,4,4,4,5,5,4,4,4,4,5,5,4,45,5,5,Bachelor,Male,Other,Other,2020,2022,Divorced,
+5,7,3,2,7,4,3,6,6,4,2,5,7,6,5,6,5,5,6,5,7,6,5,6,5,6,35,5,5,Professional education,Male,Portugal,Portugal,2020,2022,Married,Architect
+5,5,4,4,4,4,3,4,4,5,4,5,4,5,4,5,4,5,4,4,4,5,5,5,4,4,35,5,5,Bachelor,Male,Other,Other,2021,2022,Married,
+5,4,3,4,5,4,5,4,5,5,4,3,3,3,3,4,2,3,3,4,3,3,4,4,2,4,29,5,5,Bachelor,Male,Other,Other,2021,2023,Married,Other
+4,5,2,1,5,3,4,4,5,6,4,6,5,5,6,5,6,6,5,5,5,5,4,6,5,5,34,5,5,Professional education,Male,Portugal,Portugal,2020,2023,Married,Lawyer
+5,5,5,4,6,5,2,4,5,4,1,5,4,4,5,5,5,4,6,5,5,4,5,5,5,6,32,5,4,Bachelor,Female,Portugal,Portugal,2021,2023,Married,"Finance (Banks, Insurance, Brokers)"
+6,7,3,3,5,5,2,7,5,6,2,6,5,5,7,5,7,6,5,6,5,5,6,7,6,5,39,5,4,Professional education,Male,Portugal,Portugal,2020,2023,Married,Lawyer
+5,4,3,4,4,5,4,5,4,4,3,4,5,4,5,4,5,5,4,5,4,5,4,5,4,5,43,5,5,Bachelor,Male,Other,Other,2021,2022,Married,
+4,5,4,3,5,4,3,4,5,5,4,5,4,4,5,4,5,4,5,4,5,4,5,4,5,4,49,4,4,High school,Male,Other,Other,2020,2020,Divorced,
+7,7,6,6,2,1,1,1,1,1,1,3,2,6,6,5,7,7,7,7,7,5,5,6,2,2,33,7,6,Bachelor,Female,Other,Other,2020,Still working,Married,Design
+5,4,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,5,4,5,4,4,4,5,4,5,35,4,4,Bachelor,Male,Other,Other,2021,2022,Divorced,
+5,4,2,4,5,4,3,4,4,4,3,5,4,5,3,5,5,5,4,5,4,5,3,4,4,5,33,4,4,Bachelor,Male,Other,Other,2021,2022,Divorced,
+4,4,4,4,4,5,4,5,4,5,3,4,3,4,5,5,4,5,5,5,4,5,5,5,4,5,25,4,4,Bachelor,Female,Other,Other,2022,2022,,
+4,4,4,4,5,5,3,5,5,5,3,5,5,5,5,5,5,5,5,6,5,4,4,5,4,5,25,4,4,High school,Male,Other,Other,2021,2021,Divorced,
+4,3,5,4,6,5,6,5,5,5,4,4,5,2,4,4,2,3,5,4,5,5,3,5,4,6,34,5,4,Professional education,Female,Portugal,Portugal,2021,2022,Married,Design
+5,6,3,4,4,6,3,6,5,6,2,6,6,6,6,5,5,7,6,7,7,5,6,5,6,6,40,6,5,Professional education,Male,Portugal,Portugal,2019,2020,Married,Design
+5,5,5,4,3,4,3,5,4,4,2,4,4,6,6,4,6,5,5,6,6,5,5,6,6,5,31,6,1,Bachelor,Male,Angola,Angola,2021,Still working,Single,Educação
+6,6,6,7,7,2,6,7,6,7,6,7,7,2,6,2,2,7,7,7,7,5,6,6,4,1,28,3,3,Bachelor,Female,Portugal,Portugal,2020,Still working,Married,Other
+7,7,7,3,1,4,3,7,2,2,4,1,2,5,5,3,7,5,7,6,6,2,3,3,1,1,33,3,1,Professional education,Female,Portugal,Portugal,2022,Still working,Married,Other
+7,7,7,7,1,1,7,1,1,1,1,1,1,7,7,4,7,7,4,4,7,2,3,2,1,1,29,2,5,Bachelor,Female,Portugal,Portugal,2020,2021,Non-marital partnership,Other
+7,5,2,7,1,7,1,1,2,1,1,1,4,7,7,7,7,7,7,7,7,1,1,3,2,1,38,6,1,Bachelor,Male,Portugal,Portugal,2020,Still working,Married,IT
+7,7,7,7,1,7,1,7,1,1,1,1,1,7,7,7,7,7,7,7,7,1,1,1,1,1,28,7,1,Master,Male,Portugal,Portugal,2019,Still working,Single,Engineering
+7,7,7,7,4,2,6,3,2,1,1,3,1,7,5,4,7,6,5,5,5,2,1,1,1,1,28,2,2,High school,Female,Portugal,Portugal,2020,Still working,Single,IT
+6,6,7,7,2,1,7,6,1,2,3,1,1,3,3,1,7,7,5,4,5,2,3,3,2,1,32,7,7,Bachelor,Male,Angola,Portugal,2020,Still working,Non-marital partnership,IT
+6,7,6,7,2,5,2,4,1,3,2,1,1,7,7,5,7,7,4,5,4,6,6,6,5,4,28,3,3,Bachelor,Female,Other,Portugal,2022,Still working,Non-marital partnership,Other
+7,7,7,7,1,7,1,7,1,4,2,1,1,7,7,7,7,7,7,7,7,1,1,1,1,1,29,7,1,Bachelor,Female,Portugal,Portugal,2019,Still working,Single,Design
+6,6,6,6,1,6,2,4,2,3,3,2,2,2,2,2,2,5,4,4,4,3,3,3,3,5,31,3,1,Master,Male,Portugal,Portugal,2020,Still working,Married,IT
+7,7,7,4,3,7,1,4,1,1,2,1,1,7,4,4,7,6,6,6,7,4,4,4,4,4,30,5,2,Bachelor,Female,Portugal,Portugal,2020,Still working,Non-marital partnership,Other
+7,7,7,7,1,6,1,7,1,1,7,1,1,7,7,5,7,7,7,7,7,1,3,2,1,1,29,7,1,Master,Male,Portugal,Portugal,2020,Still working,Single,IT
+6,6,7,7,1,7,1,7,1,1,1,1,1,7,7,1,7,7,7,7,7,1,1,2,1,1,32,7,1,Professional education,Male,Portugal,Portugal,2019,Still working,Single,IT
+7,7,7,7,1,7,7,7,1,4,3,4,1,2,5,2,7,7,7,7,7,4,4,4,4,4,28,7,1,Bachelor,Male,Portugal,Portugal,2022,Still working,Married,IT
+7,7,7,7,2,5,3,5,2,1,2,1,1,5,4,4,6,5,5,5,5,2,4,1,1,2,32,5,2,Bachelor,Male,Portugal,Portugal,2020,Still working,Single,IT
+7,7,7,7,1,1,1,2,1,1,1,1,1,7,7,4,7,7,6,7,7,1,1,1,1,1,39,7,4,Bachelor,Male,Portugal,Portugal,Before Pandemic,Still working,Married,Engineering
+7,7,7,7,4,7,1,7,1,1,3,1,1,7,7,1,7,7,7,7,7,1,1,1,1,1,34,5,1,Master,Male,Portugal,Portugal,2020,Still working,Non-marital partnership,IT
+7,7,7,7,4,2,3,6,2,2,2,2,2,5,5,3,6,6,6,6,6,1,1,1,1,1,35,6,2,High school,Female,Portugal,Portugal,Before Pandemic,Still working,Single,IT
+7,7,7,7,3,4,4,4,3,1,3,1,1,7,7,5,7,7,5,5,6,2,3,3,1,2,26,4,2,Master,Female,Portugal,Portugal,2022,Still working,Single,IT
+6,6,1,7,2,2,3,3,6,6,2,2,2,6,6,5,7,5,4,4,7,3,2,4,4,6,39,7,2,Bachelor,Male,Portugal,Portugal,2020,Still working,Non-marital partnership,IT
+7,7,6,6,2,4,1,4,2,1,1,2,1,7,7,4,7,7,4,4,4,2,3,2,2,1,42,3,1,Master,Male,Portugal,Portugal,2020,Still working,Single,Engineering
+7,7,7,7,1,4,1,7,1,1,1,1,1,5,5,5,7,7,7,7,7,1,1,1,1,1,34,5,5,Bachelor,Female,Portugal,Portugal,2020,Still working,Married,IT
+7,7,7,7,1,5,2,4,1,1,1,1,1,7,7,4,7,7,4,4,1,1,1,1,1,1,29,4,1,Master,Female,Portugal,Portugal,2020,Still working,Single,IT
+7,7,7,7,3,2,4,5,1,1,1,1,1,7,7,1,7,7,5,5,5,2,2,2,1,1,31,6,1,Bachelor,Male,Portugal,Portugal,2020,Still working,Single,IT
+7,7,6,7,2,5,2,7,4,2,3,2,2,6,6,4,6,7,6,6,7,5,5,3,4,3,31,5,3,Bachelor,Male,Portugal,Portugal,2020,Still working,Single,Engineering
+7,7,7,7,1,7,1,7,1,1,1,1,1,7,7,1,7,7,7,7,7,1,1,1,4,1,29,7,1,Bachelor,Male,Portugal,Portugal,Before Pandemic,Still working,Married,IT
+6,6,6,7,1,7,2,5,1,3,4,1,1,5,6,4,7,5,4,4,4,4,5,3,1,1,33,4,1,Bachelor,Male,Portugal,Portugal,2022,Still working,Married,IT
+7,7,7,7,3,7,3,7,3,2,2,2,2,6,6,4,6,5,6,6,5,2,3,3,1,2,27,4,4,Master,Male,Portugal,Portugal,2020,Still working,Single,IT
+7,7,7,7,1,3,6,2,2,1,1,1,1,7,7,6,7,7,6,6,6,3,2,2,2,2,60,5,1,High school,Male,Portugal,Portugal,2023,Still working,Non-marital partnership,IT
+5,5,3,7,2,7,2,6,2,4,4,4,4,6,6,4,6,6,5,5,6,3,3,2,2,2,45,6,2,Bachelor,Male,Portugal,Portugal,2022,Still working,Non-marital partnership,IT
+6,6,5,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,27,4,4,Bachelor,Male,Portugal,Portugal,Before Pandemic,Still working,Non-marital partnership,IT
+5,5,3,3,2,2,6,2,2,2,6,2,2,5,5,5,5,5,5,5,5,6,6,6,6,6,50,6,6,Master,Female,Portugal,Portugal,2020,Still working,Single,IT
+7,7,7,7,1,4,1,4,1,2,5,1,1,7,7,4,7,1,1,1,1,1,1,1,1,1,58,1,3,Bachelor,Male,Portugal,Portugal,2023,Still working,Divorced,IT
+4,6,3,6,1,1,5,1,1,1,6,1,1,7,6,4,7,7,4,1,1,5,5,5,1,1,42,7,4,Professional education,Female,Portugal,Portugal,2019,Still working,Married,IT
+6,6,5,5,4,5,1,6,2,6,2,5,4,5,5,5,6,6,6,7,7,3,6,6,4,2,26,6,5,Bachelor,Female,Portugal,Portugal,2020,Still working,Married,IT
+7,7,7,7,1,7,2,6,1,1,1,1,1,7,7,7,7,7,7,7,7,1,1,1,1,1,24,4,1,Professional education,Male,Portugal,Portugal,2023,Still working,Single,IT
+6,6,6,7,1,1,1,6,1,6,1,1,1,7,7,6,7,7,7,5,5,1,1,1,1,1,42,6,1,Bachelor,Female,Portugal,Portugal,2020,Still working,Non-marital partnership,Other
+7,7,7,6,1,4,3,3,3,4,5,2,3,6,6,4,6,7,5,5,5,1,1,1,1,2,50,4,4,Bachelor,Male,Portugal,Portugal,2019,Still working,Single,IT
+7,7,1,7,3,7,3,7,2,4,2,2,2,7,6,4,7,7,6,6,6,2,4,5,2,1,26,4,4,Bachelor,Male,Portugal,Portugal,2020,Still working,Single,IT
+7,6,6,7,5,6,4,5,5,2,2,1,1,6,6,4,7,6,5,5,5,6,6,6,4,5,49,5,2,Bachelor,Male,Portugal,Portugal,2020,Still working,Married,IT
+5,5,5,6,2,5,4,4,2,3,4,4,4,5,5,5,5,4,4,3,5,4,4,4,4,4,30,4,2,Master,Male,Portugal,Portugal,2019,Still working,Married,IT
+6,7,3,7,7,7,5,7,7,3,3,1,1,1,4,1,7,7,6,7,6,5,5,5,5,1,40,4,1,Bachelor,Male,Portugal,Portugal,2020,Still working,Single,"Finance (Banks, Insurance, Brokers)"
+7,6,2,3,5,1,7,7,7,5,3,3,1,6,7,1,4,1,1,1,2,7,4,6,6,7,31,6,3,Professional education,Male,Portugal,Portugal,2022,Still working,Married,IT
+7,7,7,7,1,2,5,3,3,1,1,1,1,6,6,2,6,7,4,4,3,1,1,3,1,1,25,7,5,Bachelor,Male,Portugal,Portugal,Before Pandemic,Still working,Single,Engineering
+6,6,6,7,1,2,6,4,2,1,2,1,1,7,7,4,7,7,4,4,4,1,1,1,1,1,32,6,2,Bachelor,Male,Portugal,Portugal,2019,Still working,Single,IT
+7,7,7,7,4,7,3,6,3,3,3,1,1,5,5,6,6,6,7,7,4,4,4,4,4,4,35,6,1,Master,Male,Portugal,Portugal,Before Pandemic,Still working,Married,Engineering
+7,7,7,7,1,5,3,4,1,1,2,1,1,5,5,3,7,6,6,6,4,1,1,1,1,1,28,5,2,Bachelor,Male,Portugal,Portugal,2020,Still working,Single,Engineering
+5,5,6,6,1,4,4,6,2,3,2,2,2,6,6,3,6,5,6,6,6,1,1,1,1,1,47,6,4,High school,Female,Portugal,Portugal,2020,Still working,Divorced,IT
+7,7,7,7,1,3,2,5,1,4,1,1,1,6,6,6,7,5,6,5,5,1,1,1,1,1,25,4,1,Bachelor,Male,Portugal,Portugal,2023,Still working,Single,Engineering
+6,6,6,7,1,2,3,5,1,1,2,1,1,4,4,2,6,6,6,6,5,1,3,4,2,2,54,6,1,Bachelor,Male,Portugal,Portugal,Before Pandemic,Still working,Married,IT
+6,6,7,7,2,5,2,4,3,2,2,2,2,6,6,4,6,6,4,4,4,2,5,5,2,2,24,7,4,Master,Male,Portugal,Portugal,2023,Still working,Single,IT
+6,6,6,6,5,7,2,4,2,2,2,1,1,5,6,2,6,6,6,6,5,3,5,2,2,2,32,6,4,Bachelor,Male,Portugal,Portugal,2021,Still working,Single,IT
+7,7,7,7,1,2,1,7,1,1,1,1,1,7,7,3,7,7,7,7,7,1,1,1,1,1,44,7,2,Bachelor,Male,Portugal,Portugal,2021,Still working,Non-marital partnership,IT
+5,6,6,7,2,7,1,5,1,5,3,2,3,4,5,2,7,6,5,4,5,1,7,7,1,5,35,3,6,Master,Male,Portugal,Portugal,Before Pandemic,Still working,Single,IT
+7,7,7,7,4,4,4,2,2,1,1,2,2,6,6,4,7,6,4,5,5,2,1,1,1,1,40,1,1,Bachelor,Male,Portugal,Portugal,2019,Still working,Single,IT
+7,6,7,7,2,1,2,5,2,2,2,2,2,6,6,3,6,5,4,4,4,4,5,5,3,4,26,5,1,Master,Prefiro não dizer,Portugal,Portugal,2022,Still working,Single,IT
+7,7,7,7,1,4,1,7,2,1,1,1,1,7,7,7,7,7,7,7,7,1,1,1,1,1,38,7,3,Master,Male,Portugal,Portugal,2020,Still working,Married,IT
+6,7,6,7,1,1,5,6,5,3,3,1,1,7,7,7,7,7,5,4,1,1,1,1,1,1,38,7,1,Bachelor,Male,Portugal,Portugal,2020,Still working,Married,IT
+7,7,7,7,1,7,1,7,1,1,1,1,1,7,7,7,7,7,7,7,7,1,1,1,1,1,32,7,2,PhD,Female,Portugal,Portugal,2023,Still working,Single,IT
+7,6,7,7,3,4,3,4,1,2,1,1,1,4,4,4,7,7,4,4,4,1,2,1,1,2,29,4,1,Bachelor,Male,Other,Portugal,Before Pandemic,Still working,Single,IT
+7,7,1,7,2,2,1,5,2,3,1,4,4,5,4,4,7,4,4,4,5,1,2,3,1,2,48,3,2,Bachelor,Female,Portugal,Portugal,2020,Still working,Non-marital partnership,
+7,7,6,7,6,1,4,3,1,1,1,1,1,7,7,6,7,7,7,7,7,1,1,1,1,1,59,1,1,Bachelor,Male,Portugal,Portugal,2022,Still working,Married,IT
+7,7,6,7,4,7,6,5,4,2,3,1,1,2,6,2,6,5,4,4,4,1,3,5,1,1,44,7,4,Bachelor,Male,Portugal,Portugal,Before Pandemic,Still working,Non-marital partnership,IT
+7,7,7,7,1,7,1,7,1,1,1,1,1,7,7,7,7,7,7,7,7,1,1,2,1,1,29,7,1,Bachelor,Male,Portugal,Portugal,Before Pandemic,Still working,Non-marital partnership,IT
+3,4,5,4,3,7,6,5,3,4,4,4,4,5,3,3,4,4,5,5,5,5,4,4,5,2,22,3,5,Bachelor,Female,Portugal,Portugal,2022,Still working,Single,Culture
+7,7,7,7,1,4,1,4,1,4,3,2,1,7,6,4,6,6,5,6,6,2,2,2,2,3,31,7,2,Bachelor,Male,Portugal,Portugal,2019,Still working,Married,"Finance (Banks, Insurance, Brokers)"
+7,7,7,7,1,3,1,7,1,1,1,1,1,7,7,3,7,7,7,7,3,1,1,1,3,1,37,7,1,Professional education,Male,Portugal,Portugal,2019,Still working,Non-marital partnership,IT
+6,6,6,7,1,6,1,5,1,2,2,1,1,7,7,4,7,6,4,4,4,2,5,4,2,5,44,4,4,Bachelor,Female,Portugal,Portugal,Before Pandemic,Still working,Married,IT
+7,5,7,7,1,1,4,4,1,2,2,1,1,4,7,1,7,7,3,4,4,1,2,3,1,1,25,4,1,Master,Male,Portugal,Portugal,2022,Still working,Single,IT
+5,5,5,7,3,3,5,2,3,5,6,6,6,4,2,1,3,3,5,5,4,2,4,3,2,6,32,7,4,Bachelor,Female,Portugal,Portugal,Before Pandemic,Still working,Single,Other
+7,7,7,7,1,6,1,6,1,1,2,1,1,7,7,2,7,7,7,7,7,1,2,2,2,1,30,4,2,Bachelor,Female,Portugal,Portugal,2021,Still working,Non-marital partnership,IT
+7,7,7,7,2,4,3,4,2,1,1,1,1,7,7,4,7,7,5,4,4,1,1,1,1,1,31,5,1,Professional education,Male,Portugal,Portugal,2020,Still working,Single,IT
+7,7,7,7,4,1,4,6,2,6,4,5,5,7,7,4,7,6,6,6,5,1,3,3,3,1,27,4,1,Master,Female,Portugal,Portugal,2020,Still working,Single,IT
+6,6,7,7,5,6,4,4,1,2,3,1,1,5,5,4,5,6,6,6,5,5,6,6,5,3,42,6,4,Bachelor,Female,Portugal,Portugal,2020,Still working,Single,Other
+6,7,7,7,4,7,3,7,1,1,1,7,1,7,4,7,7,7,7,7,7,1,1,1,1,1,29,7,1,Bachelor,Female,Portugal,Portugal,2019,Still working,Single,Design
+6,6,6,7,2,7,2,6,1,5,3,2,2,5,5,2,2,5,7,7,7,5,4,2,3,6,32,5,1,Bachelor,Female,Portugal,Portugal,2020,Still working,Single,IT
+5,5,6,7,2,6,2,6,2,4,4,3,3,4,3,3,3,6,6,6,6,5,5,5,5,3,31,5,2,Bachelor,Male,Portugal,Portugal,2020,Still working,Non-marital partnership,IT
+6,6,6,7,3,5,5,3,2,2,3,2,2,6,6,4,6,6,6,6,6,2,3,2,2,2,49,4,5,Bachelor,Female,Portugal,Portugal,2020,Still working,Married,IT
+4,4,3,3,4,6,1,7,4,4,4,6,4,2,3,2,1,7,7,7,7,2,1,1,4,7,43,6,6,Bachelor,Male,Angola,Other,2020,2023,Married,Public administration
+7,7,7,7,1,6,2,6,1,1,1,1,1,6,7,4,7,7,6,6,6,1,2,1,1,1,51,4,2,Bachelor,Male,Portugal,Portugal,2019,Still working,Divorced,IT
+5,5,6,7,1,6,2,4,2,4,1,4,4,7,7,2,7,6,6,6,5,1,2,2,1,1,33,7,4,Master,Male,Portugal,Portugal,2021,Still working,Non-marital partnership,IT
+7,7,6,7,2,3,2,5,2,1,2,1,1,7,7,5,7,6,6,7,6,1,2,2,1,1,38,2,1,Master,Prefiro não dizer,Portugal,Portugal,2020,Still working,Married,IT
+7,7,1,1,1,6,2,1,1,1,1,1,1,7,7,6,7,4,4,5,4,3,4,3,4,5,30,5,2,Bachelor,Female,Portugal,Portugal,2020,Still working,Non-marital partnership,IT
+4,4,4,3,4,5,4,4,4,4,2,4,4,4,4,4,4,6,3,4,4,1,1,4,1,4,37,4,4,Bachelor,Male,Portugal,Portugal,2020,Still working,Married,IT
+5,5,4,7,1,7,3,4,1,1,3,3,3,7,5,5,7,7,5,7,5,1,4,3,3,3,29,5,3,Bachelor,Female,Portugal,Portugal,2019,Still working,Single,IT
+7,7,7,7,1,7,1,7,1,1,7,1,1,7,7,1,2,7,7,7,7,1,1,1,1,1,28,7,7,Bachelor,Female,Portugal,Portugal,2019,Still working,Married,IT
+5,4,3,6,3,2,3,4,4,3,6,2,2,2,3,2,6,6,6,6,4,1,2,1,1,2,40,4,1,Bachelor,Female,Angola,Angola,Before Pandemic,Still working,Married,Public administration
+7,7,7,7,1,7,3,1,3,3,1,7,1,7,7,3,7,7,7,7,7,1,7,1,7,1,33,7,1,Bachelor,Male,Angola,Angola,2021,2022,Married,"Finance (Banks, Insurance, Brokers)"
+7,7,7,7,4,7,1,7,1,7,1,7,7,5,7,7,7,7,7,7,7,6,6,5,5,5,29,5,3,Bachelor,Female,Angola,Angola,2020,2020,Single,Engineering
+4,4,5,5,3,5,3,5,2,5,3,3,4,4,4,5,5,5,6,6,7,2,2,2,2,2,26,4,6,Bachelor,Male,Angola,Angola,2020,2021,Single,Other
+5,6,6,7,1,7,1,7,1,1,2,5,2,6,2,6,6,6,6,6,6,1,1,3,1,1,37,6,1,Master,Male,Angola,Portugal,2020,Still working,Married,IT
+7,7,7,7,1,7,1,4,1,1,1,1,1,7,7,4,7,7,7,7,7,1,1,1,1,1,41,4,1,Bachelor,Male,Portugal,Portugal,2020,Still working,Non-marital partnership,IT
+7,7,7,7,1,7,1,7,1,1,1,1,1,7,7,7,7,7,7,7,7,7,1,1,1,7,30,5,5,Bachelor,Male,Angola,Angola,Before Pandemic,2022,Single,
+7,7,7,7,4,7,2,7,2,5,2,2,2,6,6,5,6,7,7,1,7,1,1,1,1,1,46,4,4,High school,Female,Portugal,Portugal,2020,Still working,Non-marital partnership,"Finance (Banks, Insurance, Brokers)"
+7,7,7,7,1,3,1,7,1,1,1,1,1,7,7,7,7,7,7,7,7,1,1,1,1,1,35,6,3,Professional education,Male,Portugal,Portugal,2023,Still working,Married,IT
+7,7,7,7,1,4,1,6,1,1,1,1,1,7,7,2,7,7,7,7,7,1,1,1,1,1,56,1,1,Bachelor,Male,Portugal,Portugal,2021,Still working,Divorced,IT
+7,7,7,6,5,2,3,6,5,2,4,4,5,6,7,2,7,5,2,2,2,5,6,6,2,2,49,4,1,PhD,Male,Portugal,Portugal,2022,Still working,Single,IT
+7,7,7,3,1,1,1,4,1,5,1,1,1,7,7,3,7,7,7,7,5,1,1,2,1,1,33,6,1,Professional education,Male,Portugal,Portugal,2020,Still working,Married,IT
+7,7,7,7,1,7,1,7,1,1,1,1,1,6,7,7,7,7,7,7,7,1,1,1,1,1,39,7,5,Bachelor,Male,Portugal,Portugal,Before Pandemic,Still working,Married,IT
+5,4,3,5,3,4,5,2,4,4,3,3,4,4,4,3,4,4,3,3,4,3,5,4,4,4,32,4,3,Bachelor,Male,Angola,Angola,2021,2022,Married,Design
+6,6,7,7,3,7,1,7,7,2,1,2,1,4,7,3,7,7,7,7,7,5,4,3,1,1,27,1,3,Bachelor,Female,Portugal,Portugal,2020,Still working,Single,IT
+7,6,7,5,5,2,3,5,6,6,2,6,4,4,6,6,3,5,5,6,4,4,6,7,5,5,32,5,3,Bachelor,Male,Portugal,Portugal,2020,Still working,Married,IT
