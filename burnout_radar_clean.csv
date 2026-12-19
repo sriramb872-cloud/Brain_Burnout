@@ -1,0 +1,415 @@
+burnout_item_1,burnout_item_2,burnout_item_3,burnout_item_4,burnout_item_5,conflict_item_1,conflict_item_2,conflict_item_3,conflict_item_4,leadership_item_1,leadership_item_2,leadership_item_3,leadership_item_4,team_performance_item_1,team_performance_item_2,team_performance_item_3,team_performance_item_4,age,gender,education_level,profession
+4,4,3,4,4,6,4,3,6,4,3,6,4,6,3,5,3,37,Male,Master,Engineering
+1,6,2,3,2,1,1,1,1,1,7,4,7,7,7,7,7,30,Female,Bachelor,IT
+3,3,5,3,3,3,3,2,3,5,5,3,5,5,4,5,4,35,Male,Master,IT
+1,4,3,4,3,4,2,7,4,5,6,4,3,6,7,6,6,25,Male,Master,"Finance (Banks, Insurance, Brokers)"
+5,5,7,1,1,6,1,2,1,7,7,7,7,7,7,7,7,31,Male,Master,IT
+7,7,1,1,1,1,1,1,1,7,7,1,7,7,7,7,7,36,Male,Professional education,IT
+2,1,6,4,2,2,2,1,2,6,6,6,7,4,4,4,4,46,Male,Bachelor,IT
+6,7,2,3,2,4,4,1,1,1,2,5,3,7,6,7,6,35,Female,Bachelor,IT
+1,2,7,7,1,1,7,1,1,7,7,7,7,7,7,7,4,31,Female,Bachelor,Other
+1,1,7,1,1,1,1,1,1,7,7,2,7,7,2,2,1,26,Male,Master,"Finance (Banks, Insurance, Brokers)"
+1,1,2,4,1,1,1,1,1,6,6,4,7,5,5,6,6,29,Female,Bachelor,IT
+2,4,4,3,2,3,2,1,1,6,7,4,7,6,4,4,4,28,Male,Bachelor,IT
+4,3,2,5,2,2,5,1,1,5,5,4,4,5,3,4,4,29,Male,Bachelor,IT
+6,4,4,6,2,3,6,5,5,3,4,2,6,5,5,5,4,37,Female,High school,IT
+1,1,3,1,1,2,4,1,1,1,2,1,1,7,7,7,5,24,Male,High school,IT
+1,4,2,1,1,1,2,1,1,6,6,3,6,7,6,6,6,49,Female,Master,IT
+2,5,2,1,4,2,3,2,2,5,6,5,6,7,7,6,7,44,Male,Professional education,IT
+3,5,5,5,5,6,3,4,5,5,5,5,4,5,6,6,5,32,Male,Bachelor,Design
+4,5,4,4,7,7,3,5,4,5,5,4,7,3,3,3,2,33,Female,Bachelor,"Finance (Banks, Insurance, Brokers)"
+5,6,2,6,6,5,3,3,5,6,5,4,5,4,5,4,5,30,Female,Bachelor,Engineering
+3,5,1,3,2,2,3,2,2,5,5,5,7,4,4,1,4,29,Male,Bachelor,IT
+5,7,2,5,4,5,4,5,5,5,4,6,5,4,4,4,5,30,Male,PhD,Engineering
+4,4,3,5,6,7,3,5,5,4,6,6,6,6,2,4,4,35,Male,PhD,IT
+6,5,1,6,7,2,1,4,2,4,5,4,2,5,6,5,7,34,Female,Bachelor,IT
+5,5,3,5,5,5,3,6,5,5,5,5,5,5,5,5,6,31,Male,Bachelor,Marketing
+5,5,2,6,5,5,2,6,5,5,6,5,4,4,5,5,4,31,Male,Bachelor,Telemarketing
+5,5,3,5,6,5,3,5,5,5,5,4,4,4,4,5,5,29,Male,Professional education,Unknown
+5,5,3,5,5,5,2,5,6,5,6,6,5,5,4,4,5,32,Male,Professional education,Architect
+5,6,3,5,6,6,2,5,5,6,5,5,5,6,6,6,6,31,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+4,3,3,4,3,5,4,3,4,4,3,4,3,5,4,5,4,36,Male,Professional education,Telemarketing
+6,5,1,5,6,6,2,7,6,6,7,7,6,6,5,6,5,30,Female,Bachelor,Design
+5,7,2,5,6,6,2,7,7,4,5,6,2,4,4,4,5,29,Male,Professional education,Other
+5,6,4,5,4,6,3,6,4,4,6,5,4,6,5,6,5,45,Male,Professional education,Public administration
+6,7,2,5,6,5,2,4,6,6,7,6,5,6,5,6,5,35,Female,Professional education,Public administration
+5,6,3,4,6,6,3,6,4,6,5,4,6,6,5,4,6,53,Male,Professional education,Health Sector
+6,5,2,5,4,6,3,4,5,6,5,4,6,5,6,4,5,25,Female,Professional education,Telemarketing
+6,7,3,6,5,6,2,7,4,6,5,6,5,5,5,6,5,36,Male,Bachelor,Public administration
+6,5,4,6,4,6,3,6,4,5,6,4,6,6,5,6,5,36,Male,Professional education,Engineering
+5,6,3,6,5,5,2,5,6,5,6,5,6,5,5,6,4,26,Male,Professional education,Public administration
+3,2,7,2,2,3,6,2,2,3,3,2,2,3,2,3,3,32,Female,Professional education,Telecommunications
+5,4,3,5,1,4,3,5,4,4,5,5,6,5,5,6,6,27,Female,Bachelor,Public administration
+6,4,2,4,5,5,2,5,6,4,5,6,5,4,6,5,4,30,Male,Professional education,Public administration
+4,4,3,3,3,4,4,2,2,7,5,6,4,5,4,4,5,39,Male,Bachelor,Public administration
+6,6,2,6,6,6,2,6,6,6,6,6,6,7,7,7,7,31,Female,Middle school,Education
+4,6,4,6,4,4,2,4,5,6,5,6,5,4,6,5,4,35,Male,Professional education,Public administration
+6,5,4,5,4,6,3,4,5,6,3,5,4,6,5,4,5,35,Male,Professional education,Health Sector
+5,5,3,5,5,4,3,5,6,5,5,6,6,5,5,5,6,26,Female,Professional education,"Finance (Banks, Insurance, Brokers)"
+3,4,2,6,6,4,4,5,4,3,3,4,4,5,5,5,5,38,Male,Bachelor,IT
+2,2,3,2,2,1,1,2,2,7,7,4,5,7,6,6,7,35,Male,Bachelor,Telemarketing
+1,3,1,1,1,3,1,1,3,7,7,7,5,1,1,1,3,36,Female,Professional education,Public administration
+5,5,2,5,4,4,3,3,2,5,6,7,6,7,6,6,6,28,Female,Professional education,Education
+2,2,2,2,2,2,2,2,3,6,7,6,3,7,6,6,6,32,Female,Professional education,Marketing
+4,7,3,6,5,5,2,6,6,6,4,5,4,5,6,6,5,30,Male,Bachelor,Telemarketing
+3,3,5,2,3,3,6,3,3,3,2,3,3,4,3,3,2,32,Male,Professional education,Telemarketing
+5,4,3,4,3,5,4,4,4,5,5,5,5,6,5,5,5,34,Male,Bachelor,IT
+7,7,1,7,7,2,1,6,7,5,7,4,1,6,7,5,5,25,Male,Bachelor,Unknown
+5,3,4,6,5,5,4,5,6,5,4,5,6,6,5,5,4,33,Male,Bachelor,Education
+7,5,5,4,5,7,4,5,5,6,2,7,5,5,4,3,4,28,Male,Bachelor,IT
+2,1,2,3,1,1,1,4,1,5,7,7,6,6,5,6,7,34,Female,PhD,Engineering
+4,4,4,4,4,5,5,3,4,3,4,4,3,5,5,4,5,32,Male,Master,Education
+6,6,4,5,4,5,2,4,5,5,4,6,6,5,5,4,4,32,Male,Professional education,Engineering
+4,2,4,4,3,2,4,5,6,6,7,7,7,6,4,4,6,30,Female,Professional education,Marketing
+5,3,4,3,3,3,2,4,3,5,4,4,5,5,5,4,5,38,Female,Master,Education
+6,5,5,5,6,5,4,6,5,5,4,5,5,3,4,5,5,29,Male,PhD,Public administration
+5,6,4,3,5,5,2,5,4,5,3,5,5,5,4,5,5,28,Female,Bachelor,"Finance (Banks, Insurance, Brokers)"
+6,5,4,3,5,5,4,3,6,5,4,3,5,5,4,4,6,30,Female,PhD,Design
+5,3,3,5,5,2,3,2,2,6,6,7,6,5,6,5,5,31,Male,Bachelor,Other
+3,5,5,4,3,3,4,3,4,3,4,5,5,7,7,3,4,32,Prefer no to say,High school,Unknown
+2,7,1,7,3,5,3,2,1,3,6,6,5,7,7,7,7,25,Male,Professional education,IT
+5,2,2,5,2,7,1,3,4,7,7,6,6,7,7,6,6,31,Male,Bachelor,Other
+4,5,2,4,5,4,3,6,6,4,5,6,4,4,5,6,6,36,Female,PhD,"Finance (Banks, Insurance, Brokers)"
+4,5,2,5,5,6,4,5,5,5,4,5,5,6,5,5,5,21,Male,Bachelor,Public administration
+5,6,3,4,6,5,2,5,6,5,6,5,5,6,4,5,5,22,Male,Bachelor,Architect
+4,5,2,5,5,6,3,4,5,5,5,5,4,5,4,5,6,23,Male,Bachelor,Culture Sector
+5,4,3,3,4,5,4,3,3,4,5,6,6,5,4,5,4,31,Male,Master,Public administration
+6,5,3,5,6,5,3,5,6,5,6,5,5,5,5,4,6,24,Male,Bachelor,Design
+6,6,3,5,6,6,3,5,6,6,5,6,6,6,5,5,6,23,Male,Bachelor,Architect
+5,6,3,5,4,5,3,5,5,6,5,4,5,5,4,5,5,28,Female,Bachelor,Engineering
+4,3,6,3,3,3,4,4,3,4,3,3,3,4,4,4,2,31,Male,Professional education,Lawyer
+5,4,3,3,3,5,4,4,4,5,5,6,6,5,5,4,3,26,Male,Master,Marketing
+6,7,3,4,4,5,4,4,5,5,5,4,4,5,4,4,6,27,Male,PhD,Telecommunications
+4,4,3,5,7,6,4,5,4,5,5,6,5,5,5,4,5,28,Female,Master,Entertainment
+6,5,3,4,5,5,2,5,5,5,6,5,5,4,6,6,6,27,Female,Bachelor,Health Sector
+5,6,2,5,5,6,3,5,5,6,6,5,5,6,5,5,6,28,Male,Bachelor,Engineering
+5,6,3,5,5,6,3,5,5,6,5,5,5,6,4,5,6,29,Female,Bachelor,Marketing
+5,5,2,5,5,5,2,5,5,5,6,5,5,6,6,6,5,25,Female,Professional education,Lawyer
+5,6,2,5,5,5,2,5,5,5,6,6,5,6,5,6,5,26,Male,Bachelor,Entertainment
+4,5,4,5,5,4,4,4,5,4,4,5,5,5,3,5,5,26,Female,Bachelor,Public administration
+5,3,4,3,2,5,3,5,5,5,2,5,3,4,2,2,3,20,Female,Bachelor,Marketing
+4,4,4,2,2,4,2,3,2,4,4,5,6,5,4,5,5,24,Female,Master,Culture Sector
+3,5,4,3,5,4,5,5,4,4,5,4,3,3,3,4,4,31,Male,Bachelor,Entertainment
+5,4,6,4,4,4,5,5,3,5,2,4,5,4,3,5,5,34,Male,Bachelor,Culture Sector
+5,6,2,5,5,5,2,5,4,6,5,4,4,6,4,4,5,33,Male,Master,Public administration
+5,5,4,3,3,5,4,5,5,5,5,4,4,4,5,5,6,32,Male,PhD,Entertainment
+6,6,3,4,4,5,4,4,6,6,5,4,5,5,6,4,3,31,Female,Master,Telemarketing
+5,5,2,5,3,5,3,4,5,5,6,6,6,5,3,4,5,30,Male,Master,"Finance (Banks, Insurance, Brokers)"
+2,6,1,1,1,6,2,1,2,6,6,2,6,5,5,5,6,38,Female,Professional education,Unknown
+6,5,3,5,5,5,3,6,5,5,6,5,5,6,5,6,5,27,Male,Bachelor,Education
+6,6,3,5,6,5,2,6,5,6,5,5,6,6,5,5,6,28,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+5,6,2,5,5,5,2,6,5,6,5,5,5,5,6,5,4,29,Female,Master,Telecommunications
+5,6,2,5,5,6,3,6,6,6,5,5,6,5,6,6,5,30,Male,Master,Entertainment
+5,6,3,5,6,5,2,6,5,5,6,6,6,6,5,6,6,31,Male,Master,Engineering
+5,2,2,2,2,4,4,3,5,2,5,7,6,6,6,5,2,28,Female,PhD,Design
+2,3,1,2,1,2,2,2,2,7,7,4,5,7,7,7,5,31,Female,High school,Unknown
+5,6,2,5,6,6,3,5,6,5,6,5,5,5,6,5,5,35,Male,Master,Health Sector
+5,6,2,5,5,5,2,6,5,5,6,6,5,5,5,6,6,34,Female,Master,Lawyer
+5,6,2,5,5,5,2,5,5,5,6,5,5,6,5,6,6,33,Male,Master,Culture Sector
+6,5,2,6,5,6,3,5,6,6,5,5,6,6,6,5,5,32,Male,Bachelor,Culture Sector
+5,6,3,5,4,5,3,6,6,6,5,6,5,5,6,5,5,31,Male,Bachelor,Architect
+4,5,2,3,3,3,6,4,3,7,7,5,4,4,6,4,5,25,Female,Master,"Finance (Banks, Insurance, Brokers)"
+5,5,4,6,5,5,4,5,4,5,6,5,6,5,6,5,4,30,Female,Bachelor,Engineering
+6,6,4,3,4,5,2,5,4,5,3,4,5,5,4,6,5,29,Male,Bachelor,Education
+5,5,5,3,5,5,3,3,3,5,5,4,3,5,6,4,3,28,Male,Master,Public administration
+5,3,4,5,6,5,2,3,4,5,5,3,3,5,5,3,4,27,Female,Master,Design
+6,6,3,3,4,5,4,5,4,6,4,4,5,4,5,3,4,26,Male,PhD,Design
+3,4,4,3,2,2,3,3,3,5,5,3,6,5,5,6,5,30,Male,Professional education,Other
+6,6,2,6,4,3,3,5,4,6,5,5,5,5,4,5,4,28,Male,Bachelor,Marketing
+3,4,1,2,1,3,1,1,1,7,7,7,7,7,7,7,7,21,Male,Bachelor,Other
+1,5,1,1,1,5,3,2,2,6,6,6,6,5,6,5,6,28,Male,Bachelor,Unknown
+7,1,1,1,1,1,1,1,1,7,7,7,6,7,1,1,1,33,Male,Bachelor,Engineering
+2,5,2,1,1,1,4,1,1,6,6,3,6,6,6,6,6,30,Male,Bachelor,Design
+2,1,3,5,1,1,5,1,1,7,7,6,5,6,7,6,6,40,Male,Bachelor,Architect
+4,5,3,4,5,5,2,5,7,5,6,5,6,6,5,6,7,25,Male,Bachelor,Education
+5,5,3,5,5,5,3,5,5,5,5,5,5,5,5,5,5,28,Female,Professional education,Unknown
+5,4,4,5,4,4,3,5,4,4,6,5,5,5,6,5,5,22,Male,Master,Design
+6,6,1,6,3,5,3,4,4,3,5,6,7,5,6,5,5,34,Male,Bachelor,Engineering
+3,5,3,3,4,3,4,4,5,4,4,4,4,4,4,5,5,28,Male,Bachelor,Other
+3,5,3,5,5,3,4,3,4,4,4,5,5,4,5,5,5,32,Female,Professional education,"Finance (Banks, Insurance, Brokers)"
+5,3,2,6,2,2,2,2,2,6,6,6,5,6,6,5,6,25,Female,Professional education,Unknown
+5,5,3,5,6,5,4,5,6,5,6,5,5,5,5,4,5,32,Female,PhD,Entertainment
+5,4,4,5,4,3,5,5,4,4,4,3,5,4,5,4,3,24,Male,Master,IT
+2,1,6,5,2,3,1,2,5,2,6,5,1,4,6,5,6,26,Male,Bachelor,IT
+2,4,4,6,3,3,2,2,2,5,6,4,5,6,7,6,6,30,Male,Master,Design
+3,4,3,3,4,4,3,4,5,6,5,5,5,5,6,4,5,36,Male,High school,Unknown
+3,2,2,1,1,7,2,6,2,7,7,6,1,7,5,6,7,28,Male,Bachelor,Education
+5,2,2,7,5,5,2,6,5,5,5,7,7,7,6,5,6,32,Female,Bachelor,Unknown
+5,4,3,4,3,5,3,3,3,4,5,4,3,5,3,5,4,28,Male,Bachelor,Marketing
+4,5,4,4,5,5,4,5,4,5,6,5,5,5,5,4,4,30,Male,Bachelor,Design
+5,5,3,5,5,5,3,5,5,5,5,5,5,4,4,4,4,26,Male,Bachelor,Unknown
+3,4,3,3,3,3,3,3,3,4,5,4,4,6,4,5,5,28,Female,Master,Design
+5,6,3,6,6,5,2,5,6,6,5,6,6,6,5,6,6,34,Male,High school,Marketing
+4,3,2,6,4,4,5,5,4,4,3,4,4,5,3,5,5,24,Male,Bachelor,Design
+7,6,4,4,6,4,3,6,2,4,5,4,5,4,5,5,4,25,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+5,4,3,5,6,4,3,4,5,5,5,4,4,4,4,5,5,26,Female,Master,Health Sector
+3,4,3,4,4,3,5,2,2,4,4,3,3,7,4,4,6,30,Female,Professional education,Engineering
+4,6,3,3,3,4,4,6,7,7,5,5,6,3,3,5,3,28,Male,Bachelor,Marketing
+5,3,3,6,5,5,5,4,5,5,6,3,5,6,6,4,6,35,Male,Bachelor,Entertainment
+4,6,3,4,7,6,4,4,2,7,5,4,3,6,5,4,6,32,Female,PhD,Lawyer
+4,5,2,4,5,5,3,6,4,5,4,5,6,5,4,5,5,35,Male,Bachelor,Entertainment
+6,4,2,6,4,7,3,4,7,4,1,5,6,3,4,4,4,29,Female,Bachelor,Culture Sector
+6,6,1,7,6,7,1,6,6,7,7,6,6,6,7,6,6,42,Female,High school,Unknown
+7,7,1,7,7,7,1,7,7,7,7,7,7,7,7,7,7,32,Female,Bachelor,Telemarketing
+5,4,2,5,4,5,4,6,5,5,4,6,5,5,5,4,6,35,Male,Bachelor,Entertainment
+5,5,4,4,5,4,2,5,5,5,5,5,5,4,5,5,5,33,Male,Professional education,IT
+5,4,2,5,4,7,2,4,7,5,3,6,7,6,3,4,6,27,Male,Professional education,Education
+2,2,4,4,1,5,3,4,3,4,2,5,3,2,4,3,6,32,Female,Professional education,Other
+5,4,3,6,3,3,5,4,3,5,6,5,5,3,3,2,3,26,Female,Bachelor,Education
+5,5,2,5,6,6,3,5,6,6,5,5,5,5,6,5,5,43,Male,Master,"Finance (Banks, Insurance, Brokers)"
+6,5,3,6,5,6,3,5,6,6,5,6,5,6,5,5,5,43,Male,Master,"Finance (Banks, Insurance, Brokers)"
+6,5,2,5,5,5,2,5,5,5,6,5,6,6,5,6,5,44,Male,Bachelor,IT
+6,5,2,5,6,6,3,6,5,6,5,6,5,5,6,5,5,43,Male,Bachelor,Education
+6,5,3,6,5,6,3,5,6,6,6,5,5,6,5,5,5,44,Male,Bachelor,IT
+6,5,2,5,5,6,3,6,5,6,5,6,5,5,4,5,6,45,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+6,5,3,6,5,5,2,5,5,5,6,5,5,5,5,6,5,43,Male,Bachelor,Education
+5,6,3,5,6,5,2,5,6,5,6,5,6,6,5,5,5,43,Male,Bachelor,IT
+6,5,3,6,5,6,3,5,5,6,5,6,5,6,5,5,5,44,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+6,5,3,5,6,6,2,5,5,6,6,5,5,5,5,6,6,43,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+4,4,4,4,5,3,3,5,6,4,5,5,4,3,5,4,3,39,Male,Bachelor,Design
+5,4,3,6,4,3,3,4,3,4,5,5,4,6,5,4,4,28,Female,Bachelor,Engineering
+6,6,3,6,1,1,3,1,4,4,5,5,1,5,5,5,5,25,Female,Bachelor,Unknown
+7,5,5,5,4,6,4,7,6,4,3,5,6,5,2,4,5,26,Female,Bachelor,Telecommunications
+2,3,3,1,1,4,1,1,1,7,7,7,7,7,7,7,7,40,Male,PhD,Education
+4,5,2,5,4,4,3,6,5,4,5,6,5,4,5,6,5,33,Female,Bachelor,Engineering
+5,6,3,5,6,5,2,5,5,5,5,6,5,5,6,5,5,43,Male,Bachelor,IT
+5,5,2,6,5,5,3,6,5,5,6,5,5,6,5,5,5,44,Male,Master,"Finance (Banks, Insurance, Brokers)"
+5,5,2,5,5,5,3,6,5,5,6,5,5,5,5,6,5,42,Male,Master,Education
+5,6,3,6,5,5,3,6,5,6,5,6,5,5,5,6,5,41,Female,Master,IT
+6,6,2,5,6,6,3,6,5,6,5,5,5,5,6,5,5,42,Female,Master,"Finance (Banks, Insurance, Brokers)"
+6,5,2,5,5,6,3,5,5,6,5,6,5,5,6,6,5,39,Female,Master,"Finance (Banks, Insurance, Brokers)"
+5,6,2,5,6,6,3,5,5,6,5,6,5,5,6,6,5,41,Female,Master,Education
+2,5,2,6,3,3,2,3,3,6,6,6,5,6,6,5,5,25,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+5,5,2,5,5,5,2,5,6,6,5,6,5,5,6,5,6,42,Female,Master,"Finance (Banks, Insurance, Brokers)"
+6,5,2,6,5,6,3,6,5,5,5,6,5,5,6,5,5,44,Female,Master,Education
+6,5,2,5,5,5,3,6,5,5,6,5,5,5,5,6,5,45,Female,Master,IT
+4,5,2,5,4,5,2,5,4,4,5,6,5,4,5,6,5,33,Female,Bachelor,Engineering
+2,5,2,3,2,2,5,2,3,6,6,7,6,6,6,5,6,30,Male,Bachelor,Design
+4,5,3,5,5,5,4,6,5,4,5,5,5,4,4,4,3,25,Male,Bachelor,Public administration
+2,1,1,2,1,5,3,3,4,6,5,7,1,7,4,4,5,32,Female,Professional education,IT
+2,2,5,2,2,2,6,2,2,2,2,2,2,5,6,5,4,30,Male,Professional education,Telemarketing
+5,6,4,1,4,4,4,4,4,4,5,4,1,5,4,1,4,28,Female,Professional education,Architect
+3,2,6,2,2,5,6,5,5,2,2,2,2,2,2,2,2,28,Male,Bachelor,Design
+6,5,4,5,5,5,3,5,5,5,4,5,5,5,4,4,4,36,Male,Bachelor,Unknown
+6,6,5,1,1,4,3,4,3,6,3,5,2,6,3,6,3,30,Male,Bachelor,Other
+5,5,2,4,3,2,6,2,2,2,2,2,2,5,5,5,5,27,Male,Bachelor,Entertainment
+4,5,4,6,3,5,5,5,6,5,3,6,5,3,6,5,5,26,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+3,5,3,4,6,6,5,5,6,6,4,5,4,5,4,5,3,32,Male,PhD,Education
+6,4,3,5,3,5,5,6,4,6,4,6,6,5,7,4,4,29,Male,Master,Lawyer
+4,5,4,4,4,5,4,5,5,5,5,4,4,5,4,4,4,32,Male,Professional education,Telemarketing
+5,3,3,3,7,3,3,5,4,5,4,5,6,6,3,5,7,25,Male,Bachelor,Education
+3,3,5,3,3,4,4,3,3,4,3,3,3,4,3,3,3,32,Male,Professional education,Lawyer
+7,4,3,6,5,6,3,3,5,2,3,5,4,5,3,4,5,31,Male,Bachelor,Architect
+3,4,4,2,4,4,4,4,2,5,3,4,3,3,3,4,4,22,Male,Bachelor,IT
+5,4,5,5,6,5,5,2,5,4,6,3,4,4,6,3,3,32,Female,Bachelor,Health Sector
+5,5,5,4,5,5,4,5,4,5,4,5,4,2,3,5,4,31,Male,Bachelor,Culture Sector
+5,3,5,3,4,5,4,3,5,5,4,6,5,5,3,7,5,46,Male,Professional education,Engineering
+2,2,3,2,4,4,4,3,4,3,4,5,4,6,5,5,5,35,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+3,3,2,3,4,5,4,4,3,4,4,4,3,6,5,4,4,32,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+3,3,3,2,4,6,4,2,4,3,3,5,4,5,5,5,4,34,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+3,3,4,2,4,5,3,2,4,2,3,3,3,4,4,5,6,32,Male,Professional education,Engineering
+3,4,3,3,4,5,4,5,5,3,4,4,4,4,5,4,5,30,Male,High school,Engineering
+3,4,3,2,3,4,4,4,3,3,4,5,5,5,4,5,5,30,Female,High school,Telemarketing
+3,4,1,2,4,5,3,3,3,3,3,3,4,4,5,6,4,32,Female,Bachelor,Architect
+4,4,5,4,3,4,4,3,2,2,5,4,4,4,4,5,3,32,Female,Professional education,Telemarketing
+3,4,4,3,4,3,6,4,4,3,5,4,5,5,4,5,4,34,Female,Bachelor,Design
+4,4,3,4,4,5,4,4,4,2,5,5,5,4,4,5,3,35,Female,Professional education,Public administration
+5,6,6,4,5,5,4,5,3,5,4,6,5,3,3,5,4,36,Male,Bachelor,Education
+5,3,3,5,4,5,4,2,4,6,5,5,3,4,6,3,2,35,Male,Bachelor,Entertainment
+4,5,1,5,4,5,4,4,1,4,4,2,3,4,4,5,5,32,Male,Professional education,Engineering
+5,4,3,3,3,5,4,5,4,5,5,4,5,4,5,3,4,36,Male,Professional education,Education
+4,2,2,4,6,4,3,4,4,4,3,4,5,5,4,5,4,41,Male,Bachelor,Public administration
+3,4,5,5,2,3,4,4,3,5,6,5,4,3,6,5,4,37,Male,Bachelor,Engineering
+5,3,6,4,5,4,3,2,2,5,4,5,3,5,6,3,3,32,Male,Professional education,Entertainment
+3,5,3,6,4,4,5,2,5,2,4,5,4,3,4,5,4,51,Female,Bachelor,Engineering
+4,5,5,4,4,5,3,5,6,4,5,5,7,5,3,5,6,26,Male,Bachelor,Entertainment
+4,6,3,4,3,4,3,4,2,2,5,5,3,5,4,6,7,32,Male,High school,Engineering
+6,5,3,4,4,5,4,4,4,5,4,4,4,4,4,4,4,31,Male,High school,Design
+6,4,5,4,5,7,4,5,4,5,3,4,4,5,6,5,4,39,Male,Bachelor,Design
+4,5,3,4,5,4,4,5,3,3,4,3,5,5,5,3,5,42,Female,Bachelor,Telecommunications
+6,7,1,6,7,5,2,7,6,6,6,6,6,7,5,6,7,29,Female,Bachelor,Engineering
+6,6,2,6,7,7,1,7,6,6,6,5,6,5,6,6,5,29,Female,Bachelor,Engineering
+6,6,2,6,6,6,2,7,7,6,6,6,6,6,6,6,7,28,Male,Bachelor,Public administration
+6,5,4,5,5,5,4,6,5,4,5,4,6,6,5,4,6,33,Male,Bachelor,Entertainment
+6,4,2,2,1,6,3,5,6,6,6,5,5,5,6,7,6,35,Male,Professional education,Marketing
+4,5,2,4,5,5,5,5,5,4,5,4,5,4,5,5,6,35,Male,Bachelor,Entertainment
+5,5,3,5,5,5,3,5,5,5,5,5,5,6,6,5,6,28,Female,Bachelor,Culture Sector
+5,5,3,7,6,3,4,5,4,7,6,5,3,6,5,5,5,22,Female,Bachelor,Engineering
+1,4,1,1,1,4,1,1,1,7,7,7,1,7,7,7,4,38,Male,Bachelor,Engineering
+4,4,4,4,4,4,4,3,4,4,3,3,4,4,4,4,4,31,Male,PhD,Design
+2,2,2,1,1,2,2,2,2,5,6,5,5,5,6,6,5,29,Male,Bachelor,Lawyer
+3,4,3,4,4,4,4,4,4,3,2,3,4,4,4,4,4,18,Male,High school,Other
+5,4,3,5,4,4,3,5,5,5,4,5,4,5,5,5,5,25,Male,Bachelor,Engineering
+7,7,1,7,7,7,1,7,7,7,7,7,7,7,7,7,7,28,Female,Professional education,Public administration
+2,1,3,2,2,5,6,4,4,5,5,7,2,6,4,3,5,26,Male,Bachelor,Engineering
+2,3,3,5,3,4,2,3,1,6,6,6,4,7,7,7,7,32,Male,Bachelor,IT
+5,5,5,5,2,7,6,7,7,5,6,7,5,3,3,5,5,29,Male,Bachelor,Architect
+3,6,4,4,4,4,5,6,4,6,4,4,5,6,3,5,4,28,Male,PhD,Education
+4,5,2,6,5,5,2,7,6,5,6,7,6,5,7,5,5,44,Female,Bachelor,Telemarketing
+5,4,4,4,3,5,3,4,4,6,5,6,6,6,5,5,4,28,Male,PhD,Unknown
+3,3,2,3,3,3,3,3,4,4,5,5,5,5,5,4,5,30,Male,Master,Design
+3,3,4,3,3,3,5,4,4,4,4,3,4,4,3,3,3,26,Female,Bachelor,Architect
+5,5,5,5,4,3,2,5,5,4,5,3,1,5,5,5,5,22,Male,Professional education,Other
+2,4,3,4,5,3,4,5,5,4,5,4,5,4,4,5,6,28,Female,High school,Telemarketing
+4,5,3,4,5,5,3,5,5,5,5,4,4,4,5,4,5,26,Female,Professional education,Architect
+7,7,1,7,7,7,1,7,7,7,7,7,7,7,7,7,7,28,Female,Master,"Finance (Banks, Insurance, Brokers)"
+1,1,2,2,2,4,2,5,4,7,6,5,6,6,6,7,6,28,Male,PhD,Architect
+7,1,1,7,4,7,1,7,7,6,7,7,7,6,7,7,7,29,Female,Bachelor,Engineering
+5,6,2,7,7,1,4,5,6,5,6,6,7,4,5,6,5,35,Male,PhD,Public administration
+6,5,2,7,7,6,1,6,6,6,5,7,6,6,7,5,7,34,Male,PhD,Entertainment
+1,1,1,7,7,2,1,7,7,7,7,7,7,7,7,7,7,29,Female,Bachelor,Engineering
+3,4,5,4,3,4,3,6,5,6,5,5,4,3,4,4,4,26,Prefer no to say,PhD,IT
+1,1,2,6,1,1,1,7,4,7,7,7,1,7,5,7,1,30,Male,PhD,Health Sector
+4,7,4,5,3,2,2,4,6,4,5,5,3,2,4,5,3,30,Male,Bachelor,Engineering
+5,5,3,6,5,4,3,4,3,3,3,4,5,5,5,5,5,28,Female,Professional education,Design
+6,4,2,6,3,6,5,6,5,7,5,6,4,3,5,6,4,36,Female,Bachelor,IT
+3,4,4,5,4,7,4,5,4,4,6,3,5,6,5,5,4,37,Male,PhD,"Finance (Banks, Insurance, Brokers)"
+5,4,3,4,5,6,5,2,2,6,4,4,4,4,4,6,6,35,Female,Bachelor,IT
+7,4,3,3,2,3,5,4,5,5,6,5,4,2,3,6,7,38,Female,Bachelor,IT
+3,2,4,5,2,5,6,6,7,3,3,1,2,7,2,2,3,38,Female,Bachelor,IT
+1,1,1,7,4,4,7,6,2,1,1,7,1,1,4,6,5,38,Male,Bachelor,IT
+2,5,7,1,6,3,4,4,2,4,1,6,1,7,3,2,6,39,Male,PhD,Lawyer
+3,2,1,2,3,2,2,2,3,4,6,4,5,6,7,5,5,38,Male,Bachelor,IT
+3,2,1,2,3,4,3,2,3,2,3,4,3,6,6,5,5,39,Female,PhD,Public administration
+5,5,3,5,5,4,4,4,5,5,4,4,4,5,5,5,5,30,Male,Bachelor,Unknown
+2,1,1,2,3,2,1,2,2,4,4,5,4,6,7,5,5,41,Male,PhD,Entertainment
+2,2,1,3,2,6,3,2,2,5,3,3,4,6,5,7,7,39,Male,PhD,IT
+5,6,1,3,2,6,3,2,1,4,5,5,3,6,3,3,5,42,Male,PhD,IT
+7,2,4,2,3,5,3,2,1,5,5,4,5,6,4,6,6,43,Male,PhD,"Finance (Banks, Insurance, Brokers)"
+5,6,4,4,4,5,3,2,1,4,5,6,4,5,4,4,7,43,Male,PhD,IT
+6,3,2,3,2,6,2,1,2,4,4,6,6,5,6,7,6,43,Male,PhD,IT
+5,4,3,5,4,4,3,4,5,4,6,4,4,5,4,5,5,35,Female,Bachelor,IT
+3,3,3,4,3,7,1,7,7,6,6,6,4,7,6,4,7,32,Male,Professional education,IT
+3,5,4,4,4,4,4,4,3,5,6,4,5,5,3,6,3,32,Male,High school,Unknown
+3,4,3,5,4,2,5,3,3,4,4,3,5,4,5,4,5,30,Female,Middle school,Education
+2,2,2,3,2,4,2,3,3,6,6,6,6,6,5,6,6,36,Male,Bachelor,Lawyer
+2,2,2,2,2,3,2,2,2,6,7,6,7,7,7,7,7,36,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+6,6,3,6,6,7,3,6,7,5,5,6,6,6,7,6,7,37,Male,High school,Lawyer
+6,7,2,5,7,6,4,6,6,6,5,6,5,5,4,6,5,50,Female,Bachelor,Engineering
+4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,27,Female,Bachelor,Unknown
+6,6,2,4,7,6,3,4,6,6,4,4,6,6,6,4,5,27,Female,Bachelor,Telemarketing
+4,4,4,4,4,4,3,4,5,5,4,5,4,4,4,4,4,25,Male,Bachelor,Unknown
+6,6,3,5,6,6,4,5,7,5,4,6,5,6,3,6,6,33,Male,Bachelor,Health Sector
+6,6,2,6,6,6,4,6,6,7,7,5,6,7,7,6,6,33,Female,Bachelor,Design
+4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,20,Male,High school,Unknown
+4,6,3,6,5,6,4,5,6,6,6,5,6,5,6,5,6,26,Male,Bachelor,Design
+5,5,3,5,7,5,2,4,5,6,5,5,6,5,6,6,6,53,Male,Bachelor,Design
+4,4,4,4,4,4,3,4,4,4,4,4,4,5,5,4,4,45,Male,Bachelor,Unknown
+7,4,3,6,6,4,2,5,7,6,5,6,5,5,6,5,7,35,Male,Professional education,Architect
+4,4,3,4,4,5,4,5,4,5,4,5,4,5,4,4,4,35,Male,Bachelor,Unknown
+5,4,5,4,5,5,4,3,3,3,3,4,2,3,3,4,3,29,Male,Bachelor,Other
+5,3,4,4,5,6,4,6,5,5,6,5,6,6,5,5,5,34,Male,Professional education,Lawyer
+6,5,2,4,5,4,1,5,4,4,5,5,5,4,6,5,5,32,Female,Bachelor,"Finance (Banks, Insurance, Brokers)"
+5,5,2,7,5,6,2,6,5,5,7,5,7,6,5,6,5,39,Male,Professional education,Lawyer
+4,5,4,5,4,4,3,4,5,4,5,4,5,5,4,5,4,43,Male,Bachelor,Unknown
+5,4,3,4,5,5,4,5,4,4,5,4,5,4,5,4,5,49,Male,High school,Unknown
+2,1,1,1,1,1,1,3,2,6,6,5,7,7,7,7,7,33,Female,Bachelor,Design
+4,4,4,4,4,4,4,4,4,4,4,4,4,5,4,5,4,35,Male,Bachelor,Unknown
+5,4,3,4,4,4,3,5,4,5,3,5,5,5,4,5,4,33,Male,Bachelor,Unknown
+4,5,4,5,4,5,3,4,3,4,5,5,4,5,5,5,4,25,Female,Bachelor,Unknown
+5,5,3,5,5,5,3,5,5,5,5,5,5,5,5,6,5,25,Male,High school,Unknown
+6,5,6,5,5,5,4,4,5,2,4,4,2,3,5,4,5,34,Female,Professional education,Design
+4,6,3,6,5,6,2,6,6,6,6,5,5,7,6,7,7,40,Male,Professional education,Design
+3,4,3,5,4,4,2,4,4,6,6,4,6,5,5,6,6,31,Male,Bachelor,Educação
+7,2,6,7,6,7,6,7,7,2,6,2,2,7,7,7,7,28,Female,Bachelor,Other
+1,4,3,7,2,2,4,1,2,5,5,3,7,5,7,6,6,33,Female,Professional education,Other
+1,1,7,1,1,1,1,1,1,7,7,4,7,7,4,4,7,29,Female,Bachelor,Other
+1,7,1,1,2,1,1,1,4,7,7,7,7,7,7,7,7,38,Male,Bachelor,IT
+1,7,1,7,1,1,1,1,1,7,7,7,7,7,7,7,7,28,Male,Master,Engineering
+4,2,6,3,2,1,1,3,1,7,5,4,7,6,5,5,5,28,Female,High school,IT
+2,1,7,6,1,2,3,1,1,3,3,1,7,7,5,4,5,32,Male,Bachelor,IT
+2,5,2,4,1,3,2,1,1,7,7,5,7,7,4,5,4,28,Female,Bachelor,Other
+1,7,1,7,1,4,2,1,1,7,7,7,7,7,7,7,7,29,Female,Bachelor,Design
+1,6,2,4,2,3,3,2,2,2,2,2,2,5,4,4,4,31,Male,Master,IT
+3,7,1,4,1,1,2,1,1,7,4,4,7,6,6,6,7,30,Female,Bachelor,Other
+1,6,1,7,1,1,7,1,1,7,7,5,7,7,7,7,7,29,Male,Master,IT
+1,7,1,7,1,1,1,1,1,7,7,1,7,7,7,7,7,32,Male,Professional education,IT
+1,7,7,7,1,4,3,4,1,2,5,2,7,7,7,7,7,28,Male,Bachelor,IT
+2,5,3,5,2,1,2,1,1,5,4,4,6,5,5,5,5,32,Male,Bachelor,IT
+1,1,1,2,1,1,1,1,1,7,7,4,7,7,6,7,7,39,Male,Bachelor,Engineering
+4,7,1,7,1,1,3,1,1,7,7,1,7,7,7,7,7,34,Male,Master,IT
+4,2,3,6,2,2,2,2,2,5,5,3,6,6,6,6,6,35,Female,High school,IT
+3,4,4,4,3,1,3,1,1,7,7,5,7,7,5,5,6,26,Female,Master,IT
+2,2,3,3,6,6,2,2,2,6,6,5,7,5,4,4,7,39,Male,Bachelor,IT
+2,4,1,4,2,1,1,2,1,7,7,4,7,7,4,4,4,42,Male,Master,Engineering
+1,4,1,7,1,1,1,1,1,5,5,5,7,7,7,7,7,34,Female,Bachelor,IT
+1,5,2,4,1,1,1,1,1,7,7,4,7,7,4,4,1,29,Female,Master,IT
+3,2,4,5,1,1,1,1,1,7,7,1,7,7,5,5,5,31,Male,Bachelor,IT
+2,5,2,7,4,2,3,2,2,6,6,4,6,7,6,6,7,31,Male,Bachelor,Engineering
+1,7,1,7,1,1,1,1,1,7,7,1,7,7,7,7,7,29,Male,Bachelor,IT
+1,7,2,5,1,3,4,1,1,5,6,4,7,5,4,4,4,33,Male,Bachelor,IT
+3,7,3,7,3,2,2,2,2,6,6,4,6,5,6,6,5,27,Male,Master,IT
+1,3,6,2,2,1,1,1,1,7,7,6,7,7,6,6,6,60,Male,High school,IT
+2,7,2,6,2,4,4,4,4,6,6,4,6,6,5,5,6,45,Male,Bachelor,IT
+4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,27,Male,Bachelor,IT
+2,2,6,2,2,2,6,2,2,5,5,5,5,5,5,5,5,50,Female,Master,IT
+1,4,1,4,1,2,5,1,1,7,7,4,7,1,1,1,1,58,Male,Bachelor,IT
+1,1,5,1,1,1,6,1,1,7,6,4,7,7,4,1,1,42,Female,Professional education,IT
+4,5,1,6,2,6,2,5,4,5,5,5,6,6,6,7,7,26,Female,Bachelor,IT
+1,7,2,6,1,1,1,1,1,7,7,7,7,7,7,7,7,24,Male,Professional education,IT
+1,1,1,6,1,6,1,1,1,7,7,6,7,7,7,5,5,42,Female,Bachelor,Other
+1,4,3,3,3,4,5,2,3,6,6,4,6,7,5,5,5,50,Male,Bachelor,IT
+3,7,3,7,2,4,2,2,2,7,6,4,7,7,6,6,6,26,Male,Bachelor,IT
+5,6,4,5,5,2,2,1,1,6,6,4,7,6,5,5,5,49,Male,Bachelor,IT
+2,5,4,4,2,3,4,4,4,5,5,5,5,4,4,3,5,30,Male,Master,IT
+7,7,5,7,7,3,3,1,1,1,4,1,7,7,6,7,6,40,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+5,1,7,7,7,5,3,3,1,6,7,1,4,1,1,1,2,31,Male,Professional education,IT
+1,2,5,3,3,1,1,1,1,6,6,2,6,7,4,4,3,25,Male,Bachelor,Engineering
+1,2,6,4,2,1,2,1,1,7,7,4,7,7,4,4,4,32,Male,Bachelor,IT
+4,7,3,6,3,3,3,1,1,5,5,6,6,6,7,7,4,35,Male,Master,Engineering
+1,5,3,4,1,1,2,1,1,5,5,3,7,6,6,6,4,28,Male,Bachelor,Engineering
+1,4,4,6,2,3,2,2,2,6,6,3,6,5,6,6,6,47,Female,High school,IT
+1,3,2,5,1,4,1,1,1,6,6,6,7,5,6,5,5,25,Male,Bachelor,Engineering
+1,2,3,5,1,1,2,1,1,4,4,2,6,6,6,6,5,54,Male,Bachelor,IT
+2,5,2,4,3,2,2,2,2,6,6,4,6,6,4,4,4,24,Male,Master,IT
+5,7,2,4,2,2,2,1,1,5,6,2,6,6,6,6,5,32,Male,Bachelor,IT
+1,2,1,7,1,1,1,1,1,7,7,3,7,7,7,7,7,44,Male,Bachelor,IT
+2,7,1,5,1,5,3,2,3,4,5,2,7,6,5,4,5,35,Male,Master,IT
+4,4,4,2,2,1,1,2,2,6,6,4,7,6,4,5,5,40,Male,Bachelor,IT
+2,1,2,5,2,2,2,2,2,6,6,3,6,5,4,4,4,26,Prefiro não dizer,Master,IT
+1,4,1,7,2,1,1,1,1,7,7,7,7,7,7,7,7,38,Male,Master,IT
+1,1,5,6,5,3,3,1,1,7,7,7,7,7,5,4,1,38,Male,Bachelor,IT
+1,7,1,7,1,1,1,1,1,7,7,7,7,7,7,7,7,32,Female,PhD,IT
+3,4,3,4,1,2,1,1,1,4,4,4,7,7,4,4,4,29,Male,Bachelor,IT
+2,2,1,5,2,3,1,4,4,5,4,4,7,4,4,4,5,48,Female,Bachelor,Unknown
+6,1,4,3,1,1,1,1,1,7,7,6,7,7,7,7,7,59,Male,Bachelor,IT
+4,7,6,5,4,2,3,1,1,2,6,2,6,5,4,4,4,44,Male,Bachelor,IT
+1,7,1,7,1,1,1,1,1,7,7,7,7,7,7,7,7,29,Male,Bachelor,IT
+3,7,6,5,3,4,4,4,4,5,3,3,4,4,5,5,5,22,Female,Bachelor,Culture
+1,4,1,4,1,4,3,2,1,7,6,4,6,6,5,6,6,31,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+1,3,1,7,1,1,1,1,1,7,7,3,7,7,7,7,3,37,Male,Professional education,IT
+1,6,1,5,1,2,2,1,1,7,7,4,7,6,4,4,4,44,Female,Bachelor,IT
+1,1,4,4,1,2,2,1,1,4,7,1,7,7,3,4,4,25,Male,Master,IT
+3,3,5,2,3,5,6,6,6,4,2,1,3,3,5,5,4,32,Female,Bachelor,Other
+1,6,1,6,1,1,2,1,1,7,7,2,7,7,7,7,7,30,Female,Bachelor,IT
+2,4,3,4,2,1,1,1,1,7,7,4,7,7,5,4,4,31,Male,Professional education,IT
+4,1,4,6,2,6,4,5,5,7,7,4,7,6,6,6,5,27,Female,Master,IT
+5,6,4,4,1,2,3,1,1,5,5,4,5,6,6,6,5,42,Female,Bachelor,Other
+4,7,3,7,1,1,1,7,1,7,4,7,7,7,7,7,7,29,Female,Bachelor,Design
+2,7,2,6,1,5,3,2,2,5,5,2,2,5,7,7,7,32,Female,Bachelor,IT
+2,6,2,6,2,4,4,3,3,4,3,3,3,6,6,6,6,31,Male,Bachelor,IT
+3,5,5,3,2,2,3,2,2,6,6,4,6,6,6,6,6,49,Female,Bachelor,IT
+4,6,1,7,4,4,4,6,4,2,3,2,1,7,7,7,7,43,Male,Bachelor,Public administration
+1,6,2,6,1,1,1,1,1,6,7,4,7,7,6,6,6,51,Male,Bachelor,IT
+1,6,2,4,2,4,1,4,4,7,7,2,7,6,6,6,5,33,Male,Master,IT
+2,3,2,5,2,1,2,1,1,7,7,5,7,6,6,7,6,38,Prefiro não dizer,Master,IT
+1,6,2,1,1,1,1,1,1,7,7,6,7,4,4,5,4,30,Female,Bachelor,IT
+4,5,4,4,4,4,2,4,4,4,4,4,4,6,3,4,4,37,Male,Bachelor,IT
+1,7,3,4,1,1,3,3,3,7,5,5,7,7,5,7,5,29,Female,Bachelor,IT
+1,7,1,7,1,1,7,1,1,7,7,1,2,7,7,7,7,28,Female,Bachelor,IT
+3,2,3,4,4,3,6,2,2,2,3,2,6,6,6,6,4,40,Female,Bachelor,Public administration
+1,7,3,1,3,3,1,7,1,7,7,3,7,7,7,7,7,33,Male,Bachelor,"Finance (Banks, Insurance, Brokers)"
+4,7,1,7,1,7,1,7,7,5,7,7,7,7,7,7,7,29,Female,Bachelor,Engineering
+3,5,3,5,2,5,3,3,4,4,4,5,5,5,6,6,7,26,Male,Bachelor,Other
+1,7,1,7,1,1,2,5,2,6,2,6,6,6,6,6,6,37,Male,Master,IT
+1,7,1,4,1,1,1,1,1,7,7,4,7,7,7,7,7,41,Male,Bachelor,IT
+1,7,1,7,1,1,1,1,1,7,7,7,7,7,7,7,7,30,Male,Bachelor,Unknown
+4,7,2,7,2,5,2,2,2,6,6,5,6,7,7,1,7,46,Female,High school,"Finance (Banks, Insurance, Brokers)"
+1,3,1,7,1,1,1,1,1,7,7,7,7,7,7,7,7,35,Male,Professional education,IT
+1,4,1,6,1,1,1,1,1,7,7,2,7,7,7,7,7,56,Male,Bachelor,IT
+5,2,3,6,5,2,4,4,5,6,7,2,7,5,2,2,2,49,Male,PhD,IT
+1,1,1,4,1,5,1,1,1,7,7,3,7,7,7,7,5,33,Male,Professional education,IT
+1,7,1,7,1,1,1,1,1,6,7,7,7,7,7,7,7,39,Male,Bachelor,IT
+3,4,5,2,4,4,3,3,4,4,4,3,4,4,3,3,4,32,Male,Bachelor,Design
+3,7,1,7,7,2,1,2,1,4,7,3,7,7,7,7,7,27,Female,Bachelor,IT
+5,2,3,5,6,6,2,6,4,4,6,6,3,5,5,6,4,32,Male,Bachelor,IT
