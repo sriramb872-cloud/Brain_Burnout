@@ -1,0 +1,351 @@
+===== BURNOUT linear REGRESSION RESULTS =====
+MAE:  0.619
+MSE:  0.660
+RMSE: 0.812
+R2:   0.354
+
+Model saved successfully!
+
+===== BURNOUT randomForest REGRESSION RESULTS =====
+MAE:  0.583
+MSE:  0.538
+RMSE: 0.734
+R2:   0.473
+
+Model saved successfully!
+
+===== desicionTree BURNOUT REGRESSION RESULTS =====
+MAE:  0.564
+MSE:  0.586
+RMSE: 0.766
+R2:   0.426
+
+Model saved successfully!
+
+as of now after cross validation we found that random forest is more realiabe then all so let go with tuning 
+
+
+========== BEST HYPERPARAMETERS ==========
+{'regressor__max_depth': 5, 'regressor__min_samples_leaf': 2, 'regressor__min_samples_split': 2, 'regressor__n_estimators': 100}
+
+Best Cross Validation MAE:
+0.575
+
+========== TUNED MODEL TEST RESULTS ==========
+MAE:  0.566
+MSE:  0.516
+RMSE: 0.718
+R2:   0.495
+
+Tuned Random Forest model saved successfully!
+Model location: D:\ML-Student-Prediction\Project\model\random_forest_tuned.pkl
+
+Tuning results saved successfully!
+Results location: D:\ML-Student-Prediction\Project\model\random_forest_tuning_results.csv
+
+Burnout score	               Category
+
+≤ 3.4	                        Low
+
+> 3.4 and ≤ 4.4	                Moderate
+
+> 4.4	                        High
+
+Training data: (331, 7)
+Testing data: (83, 7)
+
+Training category distribution:
+burnout_category
+Low         117
+Moderate    108
+High        106
+Name: count, dtype: int64
+
+===== LOGISTIC REGRESSION RESULTS =====
+Accuracy: 0.5903614457831325
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        High       0.55      0.59      0.57        27
+         Low       0.76      0.66      0.70        29
+    Moderate       0.48      0.52      0.50        27
+
+    accuracy                           0.59        83
+   macro avg       0.60      0.59      0.59        83
+weighted avg       0.60      0.59      0.59        83
+
+
+Confusion Matrix:
+[[16  2  9]
+ [ 4 19  6]
+ [ 9  4 14]]
+
+Model saved successfully!
+D:\ML-Student-Prediction\Project\model\classification\logistic_regression.pkl
+
+Training data: (331, 7)
+Testing data: (83, 7)
+
+Training category distribution:
+burnout_category
+Low         117
+Moderate    108
+High        106
+Name: count, dtype: int64
+
+===== DECISION TREE RESULTS =====
+Accuracy: 0.4819277108433735
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        High       0.47      0.56      0.51        27
+         Low       0.65      0.52      0.58        29
+    Moderate       0.36      0.37      0.36        27
+
+    accuracy                           0.48        83
+   macro avg       0.49      0.48      0.48        83
+weighted avg       0.50      0.48      0.49        83
+
+
+Confusion Matrix:
+[[15  3  9]
+ [ 5 15  9]
+ [12  5 10]]
+
+Model saved successfully!
+Model location: D:\ML-Student-Prediction\Project\model\classification\decision_tree.pkl
+
+Training data: (331, 7)
+Testing data: (83, 7)
+
+Training category distribution:
+burnout_category
+Low         117
+Moderate    108
+High        106
+Name: count, dtype: int64
+
+===== RANDOM FOREST RESULTS =====
+Accuracy: 0.6506024096385542
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        High       0.56      0.74      0.63        27
+         Low       0.78      0.72      0.75        29
+    Moderate       0.65      0.48      0.55        27
+
+    accuracy                           0.65        83
+   macro avg       0.66      0.65      0.65        83
+weighted avg       0.66      0.65      0.65        83
+
+
+Confusion Matrix:
+[[20  2  5]
+ [ 6 21  2]
+ [10  4 13]]
+
+Model saved successfully!
+Model location: D:\ML-Student-Prediction\Project\model\classification\random_forest.pkl
+
+Training data: (331, 7)
+Testing data: (83, 7)
+
+Training category distribution:
+burnout_category
+Low         117
+Moderate    108
+High        106
+Name: count, dtype: int64
+
+===== SVM CLASSIFICATION RESULTS =====
+Accuracy: 0.6024096385542169
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        High       0.58      0.56      0.57        27
+         Low       0.83      0.66      0.73        29
+    Moderate       0.47      0.59      0.52        27
+
+    accuracy                           0.60        83
+   macro avg       0.62      0.60      0.61        83
+weighted avg       0.63      0.60      0.61        83
+
+
+Confusion Matrix:
+[[15  1 11]
+ [ 3 19  7]
+ [ 8  3 16]]
+
+Model saved successfully!
+Model location: D:\ML-Student-Prediction\Project\model\classification\svm.pkl
+
+Training data: (331, 7)
+Testing data: (83, 7)
+
+Training category distribution:
+burnout_category
+Low         117
+Moderate    108
+High        106
+Name: count, dtype: int64
+
+===== GRADIENT BOOSTING RESULTS =====
+Accuracy: 0.6144578313253012
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        High       0.61      0.52      0.56        27
+         Low       0.75      0.72      0.74        29
+    Moderate       0.50      0.59      0.54        27
+
+    accuracy                           0.61        83
+   macro avg       0.62      0.61      0.61        83
+weighted avg       0.62      0.61      0.62        83
+
+
+Confusion Matrix:
+[[14  3 10]
+ [ 2 21  6]
+ [ 7  4 16]]
+
+Model saved successfully!
+Model location: D:\ML-Student-Prediction\Project\model\classification\gradient_boosting.pkl
+
+Training data: (331, 7)
+Testing data: (83, 7)
+
+Training category distribution:
+burnout_category
+Low         117
+Moderate    108
+High        106
+Name: count, dtype: int64
+
+===== LOGISTIC REGRESSION RESULTS =====
+Accuracy: 0.5903614457831325
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        High       0.55      0.59      0.57        27
+         Low       0.76      0.66      0.70        29
+    Moderate       0.48      0.52      0.50        27
+
+    accuracy                           0.59        83
+   macro avg       0.60      0.59      0.59        83
+weighted avg       0.60      0.59      0.59        83
+
+
+Confusion Matrix:
+[[16  2  9]
+ [ 4 19  6]
+ [ 9  4 14]]
+
+Model saved successfully!
+D:\ML-Student-Prediction\Project\model\classification\logistic_regression.pkl
+
+===== DECISION TREE RESULTS =====
+Accuracy: 0.4819277108433735
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        High       0.47      0.56      0.51        27
+         Low       0.65      0.52      0.58        29
+    Moderate       0.36      0.37      0.36        27
+
+    accuracy                           0.48        83
+   macro avg       0.49      0.48      0.48        83
+weighted avg       0.50      0.48      0.49        83
+
+
+Confusion Matrix:
+[[15  3  9]
+ [ 5 15  9]
+ [12  5 10]]
+
+Model saved successfully!
+Model location: D:\ML-Student-Prediction\Project\model\classification\decision_tree.pkl
+
+===== RANDOM FOREST RESULTS =====
+Accuracy: 0.6506024096385542
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        High       0.56      0.74      0.63        27
+         Low       0.78      0.72      0.75        29
+    Moderate       0.65      0.48      0.55        27
+
+    accuracy                           0.65        83
+   macro avg       0.66      0.65      0.65        83
+weighted avg       0.66      0.65      0.65        83
+
+
+Confusion Matrix:
+[[20  2  5]
+ [ 6 21  2]
+ [10  4 13]]
+
+Model saved successfully!
+Model location: D:\ML-Student-Prediction\Project\model\classification\random_forest.pkl
+
+===== SVM CLASSIFICATION RESULTS =====
+Accuracy: 0.6024096385542169
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        High       0.58      0.56      0.57        27
+         Low       0.83      0.66      0.73        29
+    Moderate       0.47      0.59      0.52        27
+
+    accuracy                           0.60        83
+   macro avg       0.62      0.60      0.61        83
+weighted avg       0.63      0.60      0.61        83
+
+
+Confusion Matrix:
+[[15  1 11]
+ [ 3 19  7]
+ [ 8  3 16]]
+
+Model saved successfully!
+Model location: D:\ML-Student-Prediction\Project\model\classification\svm.pkl
+
+===== GRADIENT BOOSTING RESULTS =====
+Accuracy: 0.6144578313253012
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        High       0.61      0.52      0.56        27
+         Low       0.75      0.72      0.74        29
+    Moderate       0.50      0.59      0.54        27
+
+    accuracy                           0.61        83
+   macro avg       0.62      0.61      0.61        83
+weighted avg       0.62      0.61      0.62        83
+
+
+Confusion Matrix:
+[[14  3 10]
+ [ 2 21  6]
+ [ 7  4 16]]
+
+Model saved successfully!
+Model location: D:\ML-Student-Prediction\Project\model\classification\gradient_boosting.pkl
+
+===== CLASSIFICATION 5-FOLD CV RESULTS =====
+              Model  Accuracy  Precision   Recall  F1 Score
+Logistic Regression  0.568069   0.561236 0.565310  0.560645
+      Decision Tree  0.552872   0.548114 0.549710  0.545406
+      Random Forest  0.613252   0.606581 0.608060  0.594578
+                SVM  0.622117   0.619489 0.618809  0.613500
+  Gradient Boosting  0.577024   0.581663 0.573631  0.567435
+  
